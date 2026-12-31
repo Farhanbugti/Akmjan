@@ -1,0 +1,547 @@
+[
+  {
+    "id": 351,
+    "q": "In business letter formatting, which style aligns ALL parts of the letter (date, address, body, signature) flush to the left margin?",
+    "options": [
+      "Hanging Style",
+      "Semi-Circular Style",
+      "Indented Style",
+      "Full Block Style"
+    ],
+    "ans": 3,
+    "exp": "Full Block Style mein letter ke tamam hissay (date, address, body, signature) left margin ke bilkul seedh mein likhe jate hain."
+  },
+  {
+    "id": 352,
+    "q": "In a 'Modified Block' letter format, which elements are placed starting near the center/right side of the page?",
+    "options": [
+      "Date, complimentary close, and signature block",
+      "Only the page number",
+      "Salutation and enclosures",
+      "Inside address and subject line"
+    ],
+    "ans": 0,
+    "exp": "Modified Block style mein date, complimentary close aur signature center/right taraf hote hain jabke paragraphs left se shuru hote hain."
+  },
+  {
+    "id": 353,
+    "q": "What is 'Open Punctuation' in official and business letters?",
+    "options": [
+      "Writing in all capital letters",
+      "Omitting punctuation marks after the salutation and complimentary close",
+      "Using exclamation marks everywhere",
+      "Removing all full stops from paragraphs"
+    ],
+    "ans": 1,
+    "exp": "Open punctuation mein 'Dear Sir' aur 'Yours faithfully' ke baad comma ya colon nahi lagaya jata."
+  },
+  {
+    "id": 354,
+    "q": "What is an 'Executive Summary' at the beginning of a formal administrative report?",
+    "options": [
+      "The bibliography section",
+      "A brief standalone overview of the report's purpose, key findings, and recommendations",
+      "The title page",
+      "A list of office executives"
+    ],
+    "ans": 1,
+    "exp": "Executive Summary 1–2 safhat mein poori report ka nichor aur sifarishat pesh karti hai taake senior officers foran samajh sakein."
+  },
+  {
+    "id": 355,
+    "q": "Which type of report assesses whether a proposed project (like opening a new university department) is practical and financially viable?",
+    "options": [
+      "Feasibility Report",
+      "Incident Report",
+      "Attendance Report",
+      "Progress Report"
+    ],
+    "ans": 0,
+    "exp": "Feasibility Report batati hai ke koi naya project technical, maliyati aur amli tor par qabil-e-amal hai ya nahi."
+  },
+  {
+    "id": 356,
+    "q": "What is the purpose of a 'Progress Report'?",
+    "options": [
+      "To publish exam results",
+      "To close a department",
+      "To recruit new staff",
+      "To inform management about the current status, milestones achieved, and challenges of an ongoing project"
+    ],
+    "ans": 3,
+    "exp": "Progress Report jari project ki raftaar, mukammal shuda marahil aur darpesh masail se management ko aagah karti hai."
+  },
+  {
+    "id": 357,
+    "q": "In a formal report, where are supporting charts, raw data tables, and sample questionnaires placed?",
+    "options": [
+      "In the subject line",
+      "In the salutation",
+      "On the cover page",
+      "In the Appendix (Annexures)"
+    ],
+    "ans": 3,
+    "exp": "Izafi data, tables aur supporting documents report ke aakhir mein Appendix ya Annexure mein lagaye jate hain."
+  },
+  {
+    "id": 358,
+    "q": "What is a 'White Paper' issued by a government or institution?",
+    "options": [
+      "Blank A4 printing paper",
+      "A leave application",
+      "An authoritative official report stating government policy, facts, or findings on an important issue",
+      "A casual memo"
+    ],
+    "ans": 2,
+    "exp": "White Paper hakoomat ya idare ki janib se kisi ahem maslay par mustanad policy aur haqaiq par mabni report hoti hai."
+  },
+  {
+    "id": 359,
+    "q": "What is a 'Green Paper' in government policy-making?",
+    "options": [
+      "A financial audit report",
+      "A final law",
+      "A preliminary consultation document issued to invite public or stakeholder discussion before finalizing a policy",
+      "Environmental recycling paper"
+    ],
+    "ans": 2,
+    "exp": "Green Paper ibtidai tajawiz par mabni document hota hai jis par awam aur stakeholders se mashwara liya jata hai."
+  },
+  {
+    "id": 360,
+    "q": "What is a 'Press Communique'?",
+    "options": [
+      "A student notice",
+      "A job advertisement",
+      "A private letter",
+      "A formal, authoritative official statement issued to the press after high-level meetings or major decisions"
+    ],
+    "ans": 3,
+    "exp": "Aala satah ke ijlas ya muahiday ke baad media ko jari kiya jane wala rasmi bayan Press Communique kehlata hai."
+  },
+  {
+    "id": 361,
+    "q": "What does 'Attention Line' in a formal business letter do?",
+    "options": [
+      "Shows the sender's phone number",
+      "Directs a letter addressed to an organization toward a specific person or department inside it",
+      "Warns of danger",
+      "Replaces the date"
+    ],
+    "ans": 1,
+    "exp": "Attention Line (e.g., Attention: Liaison Officer) batati hai ke idare ke andar yeh letter kis khas officer ko milna chahiye."
+  },
+  {
+    "id": 362,
+    "q": "What is the 'Salutation' in an official letter when you do not know the recipient's name?",
+    "options": [
+      "Hey There,",
+      "Hi Friend,",
+      "Dear Sir / Madam,",
+      "My Dear Boss,"
+    ],
+    "ans": 2,
+    "exp": "Jab recipient ka naam maloom na ho to formal letter mein 'Dear Sir / Madam' likha jata hai."
+  },
+  {
+    "id": 363,
+    "q": "If a formal letter begins with 'Dear Mr. Khan,' (using the person's name), the standard British/Pakistani complimentary close is:",
+    "options": [
+      "Yours sincerely",
+      "Yours obediently",
+      "Yours faithfully",
+      "Warm hugs"
+    ],
+    "ans": 0,
+    "exp": "Rule yaad rakhein: 'Dear Sir/Madam' ke sath 'Yours faithfully', aur naam ('Dear Mr. Khan') ke sath 'Yours sincerely' aata hai."
+  },
+  {
+    "id": 364,
+    "q": "What is 'Proofreading' before dispatching an official letter?",
+    "options": [
+      "Signing without reading",
+      "Carefully checking the final typed text for spelling, grammar, numbers, and formatting errors",
+      "Printing 100 copies",
+      "Putting the letter in an envelope"
+    ],
+    "ans": 1,
+    "exp": "Dispatch se pehle spelling, dates, figures aur grammar ki ghaltiyan check karna Proofreading kehlata hai."
+  },
+  {
+    "id": 365,
+    "q": "What is a 'Letter of Adjustment' in organizational communication?",
+    "options": [
+      "A transfer order",
+      "A formal reply resolving a customer's or stakeholder's complaint with an explanation or remedy",
+      "A resignation letter",
+      "A salary increment"
+    ],
+    "ans": 1,
+    "exp": "Kisi shikayat (complaint) ke jawab mein maslay ka hal aur mazrat pesh karne wala letter Adjustment Letter kehlata hai."
+  },
+  {
+    "id": 366,
+    "q": "In report writing, what is the 'Terms of Reference (ToR)'?",
+    "options": [
+      "The list of references at the end",
+      "A glossary of tough words",
+      "The cover design",
+      "The specific scope, objectives, authority, and deadline given to a committee or report writer"
+    ],
+    "ans": 3,
+    "exp": "ToR (Terms of Reference) kisi committee ya inquiry ko batata hai ke use kis had tak, kya kaam aur kab tak karna hai."
+  },
+  {
+    "id": 367,
+    "q": "What is 'Jargon' in official writing, and why should it generally be avoided with general audiences?",
+    "options": [
+      "Short sentences",
+      "Overly technical or specialized terminology that confuses non-expert readers",
+      "Polite greetings",
+      "Official letterhead"
+    ],
+    "ans": 1,
+    "exp": "Mushkil technical alfaaz (jargon) aam qari ko confuse karte hain; official writing hamesha sada aur wazeh honi chahiye."
+  },
+  {
+    "id": 368,
+    "q": "What does 'P.S.' at the bottom of a letter stand for?",
+    "options": [
+      "Private Secretary",
+      "Paper Sheet",
+      "Post Scriptum (Postscript — an additional remark added after the signature)",
+      "Public Service"
+    ],
+    "ans": 2,
+    "exp": "P.S. (Postscript) signature ke baad koi izafi baat likhne ke liye hota hai, magar formal government letters mein is se parhez kiya jata hai."
+  },
+  {
+    "id": 369,
+    "q": "What is a 'Letterhead'?",
+    "options": [
+      "An envelope flap",
+      "The top person in an office",
+      "A stamp pad",
+      "Pre-printed official stationery displaying the organization's logo, name, address, and contact details at the top"
+    ],
+    "ans": 3,
+    "exp": "Idare ka naam, logo aur pata jis official paper ke upar chhapa hota hai use Letterhead kehte hain."
+  },
+  {
+    "id": 370,
+    "q": "What is a 'Covering Letter' (Transmittal Letter) in official file work?",
+    "options": [
+      "A confidential envelope",
+      "A plastic file cover",
+      "A reminder note",
+      "A brief introductory letter sent along with a report, form, or package explaining what is enclosed"
+    ],
+    "ans": 3,
+    "exp": "Kisi report ya documents ke bundle ke sath bheja jane wala mukhtasar ta'arufi khat Covering Letter kehlata hai."
+  },
+  {
+    "id": 371,
+    "q": "What is 'Active Voice' preferred for in modern executive communication?",
+    "options": [
+      "It is longer and more formal",
+      "It makes sentences clearer, shorter, and more direct (e.g., 'The Registrar approved the file')",
+      "It hides who is responsible",
+      "It avoids verbs"
+    ],
+    "ans": 1,
+    "exp": "Active voice mein baat seedhi, mukhtasar aur wazeh hoti hai, jis se zimmedari saaf nazar aati hai."
+  },
+  {
+    "id": 372,
+    "q": "When is 'Passive Voice' actually useful in diplomatic or official correspondence?",
+    "options": [
+      "When delivering bad news tactfully or when the action matters more than the individual doing it",
+      "In every single sentence",
+      "Never",
+      "Only in emails"
+    ],
+    "ans": 0,
+    "exp": "Kisi ki ghalti par narmi se baat karne ya bad news dene ke liye Passive Voice zyada diplomatic hota hai."
+  },
+  {
+    "id": 373,
+    "q": "What is a 'Statutory Report'?",
+    "options": [
+      "A formal report required to be submitted periodically by law or university charter (e.g., Annual Report to Chancellor/HEC)",
+      "A voluntary newsletter",
+      "A daily attendance slip",
+      "A rumor report"
+    ],
+    "ans": 0,
+    "exp": "Jo report qanoon ya Act ke tehat lazmi jama karwani ho (jaise University Annual Report) use Statutory Report kehte hain."
+  },
+  {
+    "id": 374,
+    "q": "What is a 'Proposal' in university administration?",
+    "options": [
+      "A complaint letter",
+      "A persuasive structured document presenting a plan, justification, and budget for a new project or grant",
+      "A warning letter",
+      "A leave request"
+    ],
+    "ans": 1,
+    "exp": "Naye project, funding ya program ki manzoori ke liye tayyar kiya gaya mukammal plan Proposal kehlata hai."
+  },
+  {
+    "id": 375,
+    "q": "What does 'Vide' mean in official letters (e.g., 'vide letter No. 123 dated...')?",
+    "options": [
+      "Void / Cancelled",
+      "Video call",
+      "See / Refer to (referring the reader to a cited document or order)",
+      "Verified"
+    ],
+    "ans": 2,
+    "exp": "Latin lafz 'Vide' ka matlab 'refer to / ba-hawala' hai, jo sarkari khatoot mein bohot istemal hota hai."
+  },
+  {
+    "id": 376,
+    "q": "What does 'Perusal' mean in the common official phrase 'Submitted for kind perusal and approval'?",
+    "options": [
+      "Careful reading and examination",
+      "Photocopying",
+      "Destruction",
+      "Immediate rejection"
+    ],
+    "ans": 0,
+    "exp": "'For kind perusal' ka matlab hai 'ghaur se parhne aur mulahiza farmane ke liye'."
+  },
+  {
+    "id": 377,
+    "q": "What does 'Undersigned' mean in an Office Memorandum ('The undersigned is directed to state...')?",
+    "options": [
+      "The officer whose signature appears at the bottom of the document",
+      "The receiver",
+      "An unsigned letter",
+      "A junior clerk"
+    ],
+    "ans": 0,
+    "exp": "Undersigned ka matlab woh officer hai jis ke dastakhat document ke neeche maujood hain."
+  },
+  {
+    "id": 378,
+    "q": "What is a 'Standing Order'?",
+    "options": [
+      "A verbal request",
+      "An order given while standing",
+      "A permanent instruction or rule that remains in force until formally modified or revoked",
+      "A one-day notice"
+    ],
+    "ans": 2,
+    "exp": "Standing Order woh mustaqil hukam hota hai jo tab tak jari rehta hai jab tak naya hukam use mansookh na kare."
+  },
+  {
+    "id": 379,
+    "q": "What does 'With Reference To' (w.r.t.) indicate at the start of an official letter?",
+    "options": [
+      "The letter is cancelled",
+      "The letter is linked to or replying to a specific earlier communication or subject",
+      "The letter is a new topic",
+      "The letter is confidential"
+    ],
+    "ans": 1,
+    "exp": "w.r.t. (with reference to) pichle khat ya mauzoo ka hawala dene ke liye istemal hota hai."
+  },
+  {
+    "id": 380,
+    "q": "What does 'w.e.f.' stand for in official notifications and transfer orders?",
+    "options": [
+      "Weekly Executive Forum",
+      "Without Extra Fee",
+      "With Every File",
+      "With Effect From"
+    ],
+    "ans": 3,
+    "exp": "w.e.f. (With Effect From) batata hai ke koi hukam ya appointment kis tareekh se laagu hoga."
+  },
+  {
+    "id": 381,
+    "q": "What is an 'Incident Report' in campus or office administration?",
+    "options": [
+      "A factual written account of an unexpected event (accident, security breach, or dispute) recorded promptly",
+      "A budget forecast",
+      "A promotion list",
+      "A seminar schedule"
+    ],
+    "ans": 0,
+    "exp": "Kisi hadsay, security maslay ya jhagray ka fori aur factual tehreeri record Incident Report kehlata hai."
+  },
+  {
+    "id": 382,
+    "q": "What is 'Conciseness' in official drafting?",
+    "options": [
+      "Writing 10 pages for a 1-line order",
+      "Omitting important facts",
+      "Expressing the complete message in the fewest possible clear words without unnecessary fluff",
+      "Using only bullet points"
+    ],
+    "ans": 2,
+    "exp": "Conciseness ka matlab kam alfaaz mein poori aur wazeh baat kehna hai."
+  },
+  {
+    "id": 383,
+    "q": "In a formal report, what is a 'Bibliography'?",
+    "options": [
+      "A list of all books, articles, laws, and sources consulted or cited in the report",
+      "The table of contents",
+      "The author's biography",
+      "The budget sheet"
+    ],
+    "ans": 0,
+    "exp": "Report tayyar karne mein jin kitabon, reports ya websites se madad li gayi ho unki list Bibliography kehlati hai."
+  },
+  {
+    "id": 384,
+    "q": "What does 'For Necessary Action (FNA)' written while marking a file mean?",
+    "options": [
+      "No action needed",
+      "The receiving officer/section must take the required official steps to process the matter",
+      "Destroy the file",
+      "File not available"
+    ],
+    "ans": 1,
+    "exp": "FNA (For Necessary Action) ka matlab hai ke mutaliqa officer rules ke mutabiq zaroori karwai amal mein laye."
+  },
+  {
+    "id": 385,
+    "q": "What does 'For Information Only (FIO)' or 'FYI' mean on an endorsed copy?",
+    "options": [
+      "Reply within 1 hour",
+      "Conduct an audit",
+      "Sign and return",
+      "The copy is shared to keep the recipient informed; no direct action is required from them"
+    ],
+    "ans": 3,
+    "exp": "FIO/FYI ka matlab hai sirf aagahi ke liye bheja gaya hai, is par kisi fori action ki zaroorat nahi."
+  },
+  {
+    "id": 386,
+    "q": "Which statutory body in a Pakistani university oversees MPhil/MS and PhD research proposals, supervisors, and thesis evaluations?",
+    "options": [
+      "Estate Committee",
+      "Purchase Committee",
+      "Board of Advanced Studies and Research (BASR)",
+      "Sports Board"
+    ],
+    "ans": 2,
+    "exp": "BASR (Board of Advanced Studies and Research) university mein MPhil aur PhD research ke tamam mamlat ki manzoori deta hai."
+  },
+  {
+    "id": 387,
+    "q": "Which university body reviews recommendations from various departmental Boards of Studies within a faculty before sending them to the Academic Council?",
+    "options": [
+      "Board of Faculty (BoF)",
+      "Selection Board",
+      "Finance Committee",
+      "Transport Committee"
+    ],
+    "ans": 0,
+    "exp": "Hierarchy: Board of Studies (Department) -> Board of Faculty (Faculty) -> Academic Council (University)."
+  },
+  {
+    "id": 388,
+    "q": "Under HEC Semester Guidelines, how many weeks of teaching (excluding exam weeks) typically make up one regular semester?",
+    "options": [
+      "8 weeks",
+      "16 weeks (total 18 weeks including exams)",
+      "30 weeks",
+      "4 weeks"
+    ],
+    "ans": 1,
+    "exp": "HEC policy ke mutabiq ek regular semester mein kam az kam 16 haftay ki classes aur 2 haftay exams (kul 18 weeks) hote hain."
+  },
+  {
+    "id": 389,
+    "q": "Under HEC Plagiarism Policy, what is the standard maximum acceptable overall similarity index (Turnitin) for a thesis/research paper?",
+    "options": [
+      "50%",
+      "0% only",
+      "35%",
+      "Less than or equal to 19% (with no more than 5% from a single source)"
+    ],
+    "ans": 3,
+    "exp": "HEC Plagiarism Policy ke mutabiq overall similarity 19% se kam (aur kisi ek source se 5% se kam) honi chahiye."
+  },
+  {
+    "id": 390,
+    "q": "What does 'UMC' stand for in university examination administration?",
+    "options": [
+      "University Management Council",
+      "Undergraduate Merit Criteria",
+      "Unfair Means Committee (handling cheating/exam misconduct cases)",
+      "Unified Marks Card"
+    ],
+    "ans": 2,
+    "exp": "Imtihan mein naqal (cheating) ya be-zaabtagi ke cases ka faisla Unfair Means Committee (UMC) karti hai."
+  },
+  {
+    "id": 391,
+    "q": "Which organization in Pakistan is responsible for issuing Equivalence Certificates for Matric and Intermediate (foreign/O-A level) qualifications?",
+    "options": [
+      "FPSC",
+      "NTS",
+      "IBCC (Inter Board Coordination Commission)",
+      "HEC"
+    ],
+    "ans": 2,
+    "exp": "Matric aur FSc/A-Level ki equivalence IBCC deta hai, jabke university degrees (BS/MA/PhD) ki equivalence HEC deta hai."
+  },
+  {
+    "id": 392,
+    "q": "Which body handles university degree attestation and foreign university degree equivalence in Pakistan?",
+    "options": [
+      "Higher Education Commission (HEC)",
+      "IBCC",
+      "BISE",
+      "NADRA"
+    ],
+    "ans": 0,
+    "exp": "Higher education degrees ki attestation aur bairooni university degrees ki equivalence HEC karta hai."
+  },
+  {
+    "id": 393,
+    "q": "What is the role of a university 'Proctorial Board' (Chief Proctor)?",
+    "options": [
+      "Managing hostels only",
+      "Hiring Vice-Chancellors",
+      "Maintaining student discipline, campus peace, and code of conduct",
+      "Auditing university bank accounts"
+    ],
+    "ans": 2,
+    "exp": "Proctorial Board campus mein students ke discipline, aman-o-aman aur qawaneen par amal-daramad ko yakini banata hai."
+  },
+  {
+    "id": 394,
+    "q": "What is a 'Migration Certificate' in university admissions?",
+    "options": [
+      "An official certificate issued by a previous university/board permitting a student to transfer/enroll in another university",
+      "A hostel allotment slip",
+      "A scholarship form",
+      "A passport visa"
+    ],
+    "ans": 0,
+    "exp": "Ek board ya university se doosri university mein dakhle ke liye pichle idare ka Migration Certificate/NOC zaroori hota hai."
+  },
+  {
+    "id": 395,
+    "q": "What does 'CGPA' stand for in the semester system?",
+    "options": [
+      "Cumulative Grade Point Average",
+      "Combined General Pass Average",
+      "Central Grade Point Average",
+      "Course Grade Performance Audit"
+    ],
+    "ans": 0,
+    "exp": "CGPA (Cumulative Grade Point Average) tamam semesters ke grade points ka majmooi ausat hota hai."
+  },
+  {
+    "id": 396,
+    "q": "What does '1 Credit Hour' of a theory course normally represent in a semester?",
+    "options": [
+      "10 hours per day",
+  
