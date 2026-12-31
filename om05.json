@@ -1,0 +1,529 @@
+[
+  {
+    "id": 501,
+    "q": "What is the FIRST step in the rational administrative decision-making process?",
+    "options": [
+      "Selecting the cheapest option",
+      "Implementing the solution",
+      "Evaluating results",
+      "Identifying and clearly defining the problem"
+    ],
+    "ans": 3,
+    "exp": "Sahi faisla karne ka sab se pehla marhala maslay ko theek tarah samajhna aur define karna hota hai."
+  },
+  {
+    "id": 502,
+    "q": "What is 'Brainstorming' in group problem-solving?",
+    "options": [
+      "Criticizing every idea immediately",
+      "Reading old files",
+      "Generating a large number of creative ideas freely in a group without initial judgment",
+      "Voting secretly"
+    ],
+    "ans": 2,
+    "exp": "Brainstorming mein team ke sab log bina khauf ya tanqeed ke zyada se zyada naye ideas pesh karte hain."
+  },
+  {
+    "id": 503,
+    "q": "What is the 'Delphi Technique' in decision-making?",
+    "options": [
+      "A face-to-face argument",
+      "Collecting anonymous forecasts/opinions from a panel of experts over multiple rounds to reach consensus",
+      "A filing method",
+      "Flipping a coin"
+    ],
+    "ans": 1,
+    "exp": "Delphi Technique mein mahireen se gumnam (anonymous) questionnaires ke kai rounds mein rai le kar muttafiqa faisla kiya jata hai."
+  },
+  {
+    "id": 504,
+    "q": "A 'Programmed Decision' in office administration is one that:",
+    "options": [
+      "Is always made by the Chancellor",
+      "Happens once in 50 years",
+      "Is routine, repetitive, and handled using established rules or SOPs (e.g., approving standard casual leave)",
+      "Requires computer coding"
+    ],
+    "ans": 2,
+    "exp": "Rozmarrah ke routine faisle jin ke liye pehle se rules aur SOPs maujood hon, Programmed Decisions kehlate hain."
+  },
+  {
+    "id": 505,
+    "q": "A 'Non-Programmed Decision' is required when:",
+    "options": [
+      "Issuing a regular fee challan",
+      "Facing a novel, unstructured, or unprecedented crisis requiring judgment and creativity",
+      "Marking daily attendance",
+      "Approving a routine stationery indent"
+    ],
+    "ans": 1,
+    "exp": "Naye, ghair-mamooli ya achanak aane wale masail (jaise campus crisis) ke liye Non-Programmed Decisions lene parte hain."
+  },
+  {
+    "id": 506,
+    "q": "What is a 'Fishbone Diagram' (Ishikawa Diagram) used for?",
+    "options": [
+      "Identifying the root causes of a specific administrative or quality problem",
+      "Tracking staff salaries",
+      "Drawing office floor plans",
+      "Scheduling meetings"
+    ],
+    "ans": 0,
+    "exp": "Ishikawa ya Cause-and-Effect (Fishbone) diagram kisi maslay ki asal jar (root cause) dhoondne ke liye istemal hota hai."
+  },
+  {
+    "id": 507,
+    "q": "What is a 'Gantt Chart' in project management?",
+    "options": [
+      "A seating plan",
+      "A financial balance sheet",
+      "A horizontal bar chart showing project tasks, start/end dates, and progress over a timeline",
+      "An organizational hierarchy chart"
+    ],
+    "ans": 2,
+    "exp": "Gantt Chart bars ki shakal mein dikhata hai ke project ka kaun sa kaam kab shuru aur kab khatam hoga."
+  },
+  {
+    "id": 508,
+    "q": "In project management, what does 'CPM' stand for?",
+    "options": [
+      "Chief Project Manager",
+      "Campus Planning Model",
+      "Central Pay Manual",
+      "Critical Path Method"
+    ],
+    "ans": 3,
+    "exp": "CPM (Critical Path Method) project ke un ahem tareen marahil ki nishandahi karta hai jin mein takheer pooray project ko late kar deti hai."
+  },
+  {
+    "id": 509,
+    "q": "What does 'PERT' stand for in project planning?",
+    "options": [
+      "Public Education Review Team",
+      "Program Evaluation and Review Technique",
+      "Permanent Employee Record Table",
+      "Project Expense Reporting Tool"
+    ],
+    "ans": 1,
+    "exp": "PERT (Program Evaluation and Review Technique) complex projects ke time estimation aur scheduling ke liye istemal hota hai."
+  },
+  {
+    "id": 510,
+    "q": "What is a 'Milestone' in a project schedule?",
+    "options": [
+      "A budget deficit",
+      "A daily attendance log",
+      "A significant checkpoint or major deliverable marking the completion of a key phase",
+      "A road sign"
+    ],
+    "ans": 2,
+    "exp": "Milestone project ka woh ahem muqam hota hai jo kisi bare marhale ke mukammal hone ko zahir karta hai."
+  },
+  {
+    "id": 511,
+    "q": "What is 'Scope Creep' in project management?",
+    "options": [
+      "Cancelling a tender",
+      "Finishing a project early",
+      "Uncontrolled, unauthorized expansion of project requirements beyond the original approved plan, causing delays and cost overruns",
+      "Reducing the project team"
+    ],
+    "ans": 2,
+    "exp": "Jab project shuru hone ke baad bina manzoori ya budget ke naye kaam add hote jayein to use Scope Creep kehte hain."
+  },
+  {
+    "id": 512,
+    "q": "What are the three constraints of the classic 'Project Management Iron Triangle'?",
+    "options": [
+      "Scope, Time, and Cost (affecting Quality)",
+      "Rules, Files, and Stamps",
+      "Paper, Ink, and Printer",
+      "Staff, Building, and Cars"
+    ],
+    "ans": 0,
+    "exp": "Har project Scope, Time aur Cost ke tawazun par chalta hai; kisi ek mein tabdeeli baqi dono aur Quality par asar dalti hai."
+  },
+  {
+    "id": 513,
+    "q": "What is 'Risk Mitigation' in administrative planning?",
+    "options": [
+      "Ignoring potential problems",
+      "Taking proactive steps to reduce the likelihood or negative impact of anticipated risks",
+      "Blaming subordinates after failure",
+      "Stopping all projects"
+    ],
+    "ans": 1,
+    "exp": "Mumkina khatrat (risks) ka pehle se andaza laga kar unke nuqsan ko kam karne ki tadabeer Risk Mitigation kehlati hain."
+  },
+  {
+    "id": 514,
+    "q": "What does 'PDCA' (Deming Cycle) stand for in continuous quality improvement?",
+    "options": [
+      "Plan, Do, Check, Act",
+      "Pay, Deduct, Count, Audit",
+      "Print, Draft, Copy, Archive",
+      "Post, Diary, Close, Approve"
+    ],
+    "ans": 0,
+    "exp": "Deming ka PDCA cycle (Plan -> Do -> Check -> Act) idare ke kaam mein musalsal behtari lane ka aalami formula hai."
+  },
+  {
+    "id": 515,
+    "q": "What does 'TQM' stand for in management?",
+    "options": [
+      "Total Quality Management",
+      "Technical Queue Method",
+      "Time Quality Matrix",
+      "Total Quick Money"
+    ],
+    "ans": 0,
+    "exp": "TQM (Total Quality Management) mein idare ka har fard services aur processes ke meyar ko behtar banane mein hissa leta hai."
+  },
+  {
+    "id": 516,
+    "q": "What does the Japanese management term 'Kaizen' mean?",
+    "options": [
+      "Paper filing",
+      "Sudden total shutdown",
+      "Continuous, incremental improvement involving all employees",
+      "Strict punishment"
+    ],
+    "ans": 2,
+    "exp": "Kaizen ka matlab rozana choti choti behtariyan la kar poore system ko aala banana hai."
+  },
+  {
+    "id": 517,
+    "q": "What is 'Six Sigma' primarily focused on?",
+    "options": [
+      "Hiring 6 managers",
+      "Reducing errors, defects, and process variation using data-driven methods",
+      "Holding 6 meetings a month",
+      "Working 6 days a week"
+    ],
+    "ans": 1,
+    "exp": "Six Sigma data ki madad se kaam mein ghaltiyon (defects) ko taqreeban sifar (99.99966% accuracy) tak lane ka nizam hai."
+  },
+  {
+    "id": 518,
+    "q": "What is 'Satisficing' in administrative decision-making (coined by Herbert Simon)?",
+    "options": [
+      "Delegating every decision",
+      "Refusing to decide",
+      "Choosing the first acceptable ('good enough') solution rather than searching endlessly for the optimal one",
+      "Finding the mathematically perfect solution always"
+    ],
+    "ans": 2,
+    "exp": "Herbert Simon ke mutabiq waqt aur maloomat ki kami ki wajah se managers aksar pehla munasib ('good enough') hal chun lete hain jise Satisficing kehte hain."
+  },
+  {
+    "id": 519,
+    "q": "What is 'Bounded Rationality' in decision theory?",
+    "options": [
+      "Following rules blindly",
+      "The idea that decision-makers are limited by available information, time constraints, and cognitive limits",
+      "Making decisions only in meetings",
+      "Unlimited brain power"
+    ],
+    "ans": 1,
+    "exp": "Bounded Rationality batati hai ke insan ke paas mukammal maloomat aur la-mehdood waqt nahi hota, is liye faisle mehdood dairay mein hote hain."
+  },
+  {
+    "id": 520,
+    "q": "What is a 'Cost-Benefit Analysis (CBA)'?",
+    "options": [
+      "Auditing petty cash",
+      "Comparing the total expected costs of a project against its total expected benefits before approving it",
+      "Calculating employee overtime",
+      "Counting office chairs"
+    ],
+    "ans": 1,
+    "exp": "Kisi project ko manzoor karne se pehle us par aane wale kharch (cost) aur us se milne wale fayde (benefit) ka muwazna CBA kehlata hai."
+  },
+  {
+    "id": 521,
+    "q": "What is a 'Decision Tree'?",
+    "options": [
+      "A tree planted outside the office",
+      "A filing cabinet",
+      "A visual branching diagram mapping possible decision choices, chance events, and their likely outcomes",
+      "An organizational chart"
+    ],
+    "ans": 2,
+    "exp": "Decision Tree mukhtalif options aur unke mumkina natayej ko shakhon (branches) ki shakal mein dikha kar sahi faisle mein madad karta hai."
+  },
+  {
+    "id": 522,
+    "q": "What is 'Root Cause Analysis (RCA)'?",
+    "options": [
+      "Counting late arrivals",
+      "Treating only the surface symptoms",
+      "Filing a complaint",
+      "Investigating deeply to uncover the fundamental underlying cause of a recurring problem"
+    ],
+    "ans": 3,
+    "exp": "Maslay ke zahiri asrat ke bajaye uski asal buniyadi wajah dhoond kar khatam karna RCA kehlata hai."
+  },
+  {
+    "id": 523,
+    "q": "What is the '5 Whys' technique?",
+    "options": [
+      "Repeatedly asking 'Why?' (typically five times) to drill down to the root cause of a problem",
+      "Asking 5 people for money",
+      "Holding 5 interviews",
+      "Writing 5 memos"
+    ],
+    "ans": 0,
+    "exp": "Toyota ki ijad '5 Whys' mein baar baar 'Kyun?' poochh kar kisi bhi kharabi ki asal jar tak pohancha jata hai."
+  },
+  {
+    "id": 524,
+    "q": "What is a 'Stakeholder Matrix' (Power-Interest Grid) used for?",
+    "options": [
+      "Grading students",
+      "Categorizing stakeholders by their level of influence and interest to plan how to communicate and engage with them",
+      "Assigning parking slots",
+      "Calculating salaries"
+    ],
+    "ans": 1,
+    "exp": "Liaison aur project management mein Power-Interest Grid batata hai ke kis stakeholder ko close rakhna hai aur kis ko sirf inform karna hai."
+  },
+  {
+    "id": 525,
+    "q": "What is 'Work Breakdown Structure (WBS)' in project management?",
+    "options": [
+      "Firing staff",
+      "Decomposing a large project into smaller, manageable deliverables and tasks",
+      "Closing an office",
+      "Stopping work due to a strike"
+    ],
+    "ans": 1,
+    "exp": "Bare project ko chote aur qabil-e-intizam hisson mein taqseem karna WBS kehlata hai."
+  },
+  {
+    "id": 526,
+    "q": "What is 'Baseline' in project monitoring?",
+    "options": [
+      "A rough draft",
+      "The original approved plan (scope, schedule, budget) used as a benchmark to measure actual progress",
+      "The ground floor of a building",
+      "A minimum salary"
+    ],
+    "ans": 1,
+    "exp": "Baseline woh asal manzoor-shuda plan hai jis se muwazna kar ke dekha jata hai ke project aage hai ya peeche."
+  },
+  {
+    "id": 527,
+    "q": "What is 'Monitoring and Evaluation (M&E)'?",
+    "options": [
+      "Auditing tea bills",
+      "Continuously tracking project activities (Monitoring) and assessing overall impact/outcomes (Evaluation)",
+      "Conducting student exams",
+      "Watching CCTV cameras only"
+    ],
+    "ans": 1,
+    "exp": "Monitoring rozmarrah peshraft par nazar rakhti hai jabke Evaluation project ke majmooi asrat aur kamyabi ka jaiza leti hai."
+  },
+  {
+    "id": 528,
+    "q": "What is 'Sunk Cost Fallacy' in executive decision-making?",
+    "options": [
+      "Paying bills early",
+      "Underestimating future costs",
+      "Continuing to invest in a failing project solely because of money/time already spent that cannot be recovered",
+      "Saving too much money"
+    ],
+    "ans": 2,
+    "exp": "Jo paisa ya waqt zaya ho chuka (sunk cost), uski wajah se nakaam project par mazeed nuqsan uthate rehna Sunk Cost Fallacy hai."
+  },
+  {
+    "id": 529,
+    "q": "What is 'Confirmation Bias' in evaluating reports or candidates?",
+    "options": [
+      "Double-checking facts",
+      "Verifying degrees",
+      "Confirming meeting minutes",
+      "The tendency to favor information that supports one's pre-existing beliefs while ignoring contradictory evidence"
+    ],
+    "ans": 3,
+    "exp": "Confirmation Bias mein insan sirf wahi saboot dekhta hai jo uski pehli soch ki taeed karein, aur mukhalif haqaiq ko nazar-andaz kar deta hai."
+  },
+  {
+    "id": 530,
+    "q": "What is 'Nominal Group Technique (NGT)'?",
+    "options": [
+      "A random draw",
+      "Giving groups funny names",
+      "A solo decision",
+      "A structured group decision method where members write ideas silently first, then share and rank them democratically"
+    ],
+    "ans": 3,
+    "exp": "NGT mein har member pehle khamoshi se apne ideas likhta hai taake tez bolne wale log khamosh members par hawi na hon."
+  },
+  {
+    "id": 531,
+    "q": "What is a 'Pilot Project'?",
+    "options": [
+      "A cancelled scheme",
+      "A small-scale preliminary trial run of a new system or policy before rolling it out organization-wide",
+      "A permanent law",
+      "Training airplane pilots"
+    ],
+    "ans": 1,
+    "exp": "Naya system poore idare mein lagane se pehle kisi ek department mein tajurbati tor par chalana Pilot Project kehlata hai."
+  },
+  {
+    "id": 532,
+    "q": "What does 'ROI' stand for in evaluating administrative or training investments?",
+    "options": [
+      "Report of Inspection",
+      "Rules of Institution",
+      "Return on Investment",
+      "Record of Income"
+    ],
+    "ans": 2,
+    "exp": "ROI (Return on Investment) batata hai ke lagayi gayi raqam ya mehnat ke muqable mein kitna fayda hasil hua."
+  },
+  {
+    "id": 533,
+    "q": "What is 'Lean Management' primarily aimed at?",
+    "options": [
+      "Increasing paperwork",
+      "Hiring more layers of bosses",
+      "Maximizing value while systematically eliminating waste (time, motion, excess inventory, redundant approvals)",
+      "Reducing staff weight"
+    ],
+    "ans": 2,
+    "exp": "Lean Management ka maqsad ghair-zaroori steps aur waste (ziya) ko khatam kar ke kam wasail mein behtareen output dena hai."
+  },
+  {
+    "id": 534,
+    "q": "What does '5S' stand for in workplace organization (Sort, Set in order, Shine, Standardize, and ...)?",
+    "options": [
+      "Spend",
+      "Sign",
+      "Sustain",
+      "Speed"
+    ],
+    "ans": 2,
+    "exp": "Japanese 5S workplace system: Sort, Set in order, Shine, Standardize, aur 5th S = Sustain (barqarar rakhna)."
+  },
+  {
+    "id": 535,
+    "q": "What is 'Service Level Agreement (SLA)' in office operations or IT support?",
+    "options": [
+      "A formal commitment defining the expected standard and turnaround time for delivering a specific service",
+      "A salary contract",
+      "A leave application",
+      "A building lease"
+    ],
+    "ans": 0,
+    "exp": "SLA tay karta hai ke koi service (jaise transcript issue karna ya internet repair) kitne waqt aur kis meyar mein milni chahiye."
+  },
+  {
+    "id": 536,
+    "q": "According to Bruce Tuckman, what are the 5 stages of team development in correct order?",
+    "options": [
+      "Norming, Forming, Storming, Adjourning, Performing",
+      "Forming, Storming, Norming, Performing, Adjourning",
+      "Storming, Forming, Performing, Norming, Adjourning",
+      "Performing, Norming, Forming, Storming, Adjourning"
+    ],
+    "ans": 1,
+    "exp": "Tuckman ke 5 marahil: Forming (banna) -> Storming (ikhtilaf) -> Norming (tal-mel) -> Performing (karkardagi) -> Adjourning (ikhtitam)."
+  },
+  {
+    "id": 537,
+    "q": "What is 'Groupthink' in committee or executive meetings?",
+    "options": [
+      "Voting by secret ballot",
+      "Brainstorming effectively",
+      "Smart teamwork",
+      "A psychological phenomenon where desire for harmony causes group members to suppress dissent and make poor, uncritical decisions"
+    ],
+    "ans": 3,
+    "exp": "Groupthink mein log ittefaq dikhane ke chakar mein ghalat faisle par bhi aitraz nahi karte, jis se nuqsan hota hai."
+  },
+  {
+    "id": 538,
+    "q": "What is 'Social Loafing' in workplace teams?",
+    "options": [
+      "Taking lunch together",
+      "Working overtime",
+      "Helping teammates",
+      "The tendency of individuals to put in less effort when working in a group than when working alone"
+    ],
+    "ans": 3,
+    "exp": "Group mein jab fard ki alag zimmedari wazeh na ho to kuch log susti dikhate hain; ise Social Loafing kehte hain."
+  },
+  {
+    "id": 539,
+    "q": "Who proposed the 3-step Change Management model: 'Unfreeze -> Change -> Refreeze'?",
+    "options": [
+      "Max Weber",
+      "Adam Smith",
+      "Kurt Lewin",
+      "Henri Fayol"
+    ],
+    "ans": 2,
+    "exp": "Kurt Lewin ne tabdeeli (Change Management) ka mashhoor 3-step model diya: Unfreeze, Change (Move), aur Refreeze."
+  },
+  {
+    "id": 540,
+    "q": "Why do employees most commonly exhibit 'Resistance to Change' when a new system (like E-Office) is introduced?",
+    "options": [
+      "Because computers are cheap",
+      "Fear of the unknown, fear of losing control/skills, and comfort with old habits",
+      "Because salaries increase",
+      "They want to work harder"
+    ],
+    "ans": 1,
+    "exp": "Anjaanay ka khauf aur purani aadaton se lagao ki wajah se staff nayi tabdeeli ki mukhalifat karta hai, jise training aur communication se door kiya jata hai."
+  },
+  {
+    "id": 541,
+    "q": "What is 'Organizational Culture'?",
+    "options": [
+      "The shared values, beliefs, norms, and unwritten practices that shape how people behave in an organization",
+      "The building architecture",
+      "Annual cultural day festival",
+      "The uniform color"
+    ],
+    "ans": 0,
+    "exp": "Idare ka mahol, iqdar (values) aur kaam karne ka mushtarika andaz Organizational Culture kehlata hai."
+  },
+  {
+    "id": 542,
+    "q": "Victor Vroom's 'Expectancy Theory' of motivation states that employees are motivated when they believe:",
+    "options": [
+      "Punishment is automatic",
+      "Salary is fixed forever",
+      "Effort will lead to good Performance, Performance will earn a Reward, and the Reward is Valued",
+      "Luck decides everything"
+    ],
+    "ans": 2,
+    "exp": "Vroom ki Expectancy Theory 3 cheezon par mabni hai: Expectancy (mehnat -> performance), Instrumentality (performance -> inam), aur Valence (inam ki qadr)."
+  },
+  {
+    "id": 543,
+    "q": "J. Stacy Adams' 'Equity Theory' of motivation focuses on:",
+    "options": [
+      "Equal height of desks",
+      "Working fewer hours",
+      "Stock market shares",
+      "Employees comparing their effort-to-reward ratio with that of peers to judge fairness"
+    ],
+    "ans": 3,
+    "exp": "Equity Theory ke mutabiq agar mulazim mehsoos kare ke barabar mehnat par usay doosron se kam inam mil raha hai to uski motivation gir jati hai."
+  },
+  {
+    "id": 544,
+    "q": "What did the famous 'Hawthorne Studies' (Elton Mayo) reveal about workplace productivity?",
+    "options": [
+      "Only lighting brightness matters",
+      "Breaks reduce output",
+      "Social factors, group norms, and employees feeling valued/noticed by management significantly boost productivity",
+      "Strict punishment works best"
+    ],
+    "ans": 2,
+    "exp": "Hawthorne Studies ne Human Relations movement shuru ki — jab staff ko tawajjo aur izzat milti hai to unki karkardagi barh jati hai."
+  
