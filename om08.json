@@ -1,0 +1,477 @@
+[
+  {
+    "id": 951,
+    "q": "What is the key difference between 'Training' and 'Development' in HR management?",
+    "options": [
+      "Training focuses on specific skills for the current job (short-term); Development focuses on broader leadership and career growth (long-term)",
+      "Both are identical",
+      "Development is only for clerks",
+      "Training is only for Vice-Chancellors"
+    ],
+    "ans": 0,
+    "exp": "Training maujooda job ki khas skills (jaise Excel/drafting) sikhane ke liye hoti hai, jabke Development mustaqbil ke senior roles ke liye tayyar karti hai."
+  },
+  {
+    "id": 952,
+    "q": "What is the difference between 'Policy' and 'Procedure' in office administration?",
+    "options": [
+      "Policy is a daily checklist",
+      "Policy is a broad guiding principle ('what' and 'why'); Procedure is the exact step-by-step method ('how') to implement it",
+      "There is no difference",
+      "Procedure is made by Parliament only"
+    ],
+    "ans": 1,
+    "exp": "Policy buniyadi usool aur simt batati hai, jabke Procedure us policy par amal karne ke exact steps (SOPs) batata hai."
+  },
+  {
+    "id": 953,
+    "q": "What is the difference between a 'Rule' and a 'Policy'?",
+    "options": [
+      "A Policy allows room for judgment/discretion; a Rule is a strict specific command ('No smoking on campus') allowing NO discretion",
+      "There is no difference",
+      "Rules are optional",
+      "Policies cannot be changed"
+    ],
+    "ans": 0,
+    "exp": "Policy mein halat ke mutabiq thori gunjaish hoti hai, magar Rule sakht hukam hota hai jis par har haal mein amal lazmi hai."
+  },
+  {
+    "id": 954,
+    "q": "What is the difference between 'Authority' and 'Power' in an organization?",
+    "options": [
+      "Both are identical",
+      "Authority is the formal right attached to a post; Power is the broader personal or positional ability to influence others' behavior",
+      "Authority requires no rank",
+      "Power is always illegal"
+    ],
+    "ans": 1,
+    "exp": "Authority uhday (post) se milti hai, jabke Power ilm, shaksiyat ya asar-o-rasookh se bhi hasil ho sakti hai."
+  },
+  {
+    "id": 955,
+    "q": "What is the difference between 'Coordination' and 'Cooperation'?",
+    "options": [
+      "Coordination happens by accident",
+      "There is no difference",
+      "Cooperation is forced by law",
+      "Coordination is a deliberate, planned management effort to synchronize activities; Cooperation is voluntary willingness of staff to help each other"
+    ],
+    "ans": 3,
+    "exp": "Coordination manager ki taraf se munazzam tal-mel hai, jabke Cooperation staff ka apni khushi se ek doosre ka sath dena hai."
+  },
+  {
+    "id": 956,
+    "q": "What is the difference between 'Supervision' and 'Inspection'?",
+    "options": [
+      "Inspection is daily coaching",
+      "There is no difference",
+      "Supervision is continuous, supportive guidance during work; Inspection is periodic checking of finished work or records against standards",
+      "Supervision only happens once a year"
+    ],
+    "ans": 2,
+    "exp": "Supervision rozmarrah rahnumai aur nigrani hai, jabke Inspection waqtan fa-waqtan meyar aur records ki jaanch hai."
+  },
+  {
+    "id": 957,
+    "q": "What is the difference between 'Memo' (Office Memorandum) and 'Official Letter'?",
+    "options": [
+      "Memo is used for internal/inter-office communication without salutation; Official Letter is used for formal external correspondence with salutation and complimentary close",
+      "There is no difference",
+      "Official Letter has no date",
+      "Memo is always handwritten"
+    ],
+    "ans": 0,
+    "exp": "O.M. mein 'Dear Sir' aur 'Yours faithfully' nahi hota aur yeh aam tor par internal/inter-office hota hai; Official Letter external formal correspondence ke liye hai."
+  },
+  {
+    "id": 958,
+    "q": "What is the difference between 'Notice' and 'Agenda' of a meeting?",
+    "options": [
+      "Agenda is sent after the meeting",
+      "Both are the same document always",
+      "Notice is only verbal",
+      "Notice informs members of date, time, and venue; Agenda lists the specific items/topics to be discussed"
+    ],
+    "ans": 3,
+    "exp": "Notice meeting ki ittila (date, time, venue) deta hai aur Agenda batata hai ke kin nuqat par baat hogi."
+  },
+  {
+    "id": 959,
+    "q": "What is the difference between 'Minutes' and 'Verbatim Transcript' of a meeting?",
+    "options": [
+      "Minutes are longer than verbatim",
+      "There is no difference",
+      "Verbatim has no decisions",
+      "Minutes summarize key discussions, decisions, and action items concisely; Verbatim records every single word spoken"
+    ],
+    "ans": 3,
+    "exp": "Official meetings mein mukhtasar aur wazeh Minutes likhe jate hain, har lafz ki kahani (verbatim) nahi."
+  },
+  {
+    "id": 960,
+    "q": "What is the difference between 'Motion' and 'Resolution'?",
+    "options": [
+      "There is no difference",
+      "A Motion is a proposal put forward for debate; once passed by voting, it becomes a Resolution",
+      "A Motion is always secret",
+      "A Resolution is rejected"
+    ],
+    "ans": 1,
+    "exp": "Behas se pehle tajweez = Motion; voting se manzoor hone ke baad = Resolution."
+  },
+  {
+    "id": 961,
+    "q": "What is the difference between 'Adjournment' and 'Postponement' of a meeting?",
+    "options": [
+      "Adjournment happens a week before",
+      "Postponement happens mid-meeting",
+      "Postponement delays a meeting BEFORE it starts; Adjournment suspends a meeting that has ALREADY begun",
+      "There is no difference"
+    ],
+    "ans": 2,
+    "exp": "Meeting shuru hone se pehle tareekh aage barhana Postponement hai; chalti hui meeting ko rok kar aage barhana Adjournment hai."
+  },
+  {
+    "id": 962,
+    "q": "What is the difference between 'Transfer' and 'Promotion'?",
+    "options": [
+      "Promotion lowers rank",
+      "Transfer is a horizontal move to another post/station in the same pay scale; Promotion is a vertical move to a higher scale with greater responsibility",
+      "There is no difference",
+      "Transfer always doubles pay"
+    ],
+    "ans": 1,
+    "exp": "Transfer usi scale mein jagah/section ki tabdeeli hai; Promotion agle higher BPS scale mein taraqqi hai."
+  },
+  {
+    "id": 963,
+    "q": "What is the difference between 'Resignation' and 'Termination'?",
+    "options": [
+      "Resignation is voluntary separation initiated by the employee; Termination is involuntary separation initiated by the employer",
+      "There is no difference",
+      "Termination is voluntary",
+      "Resignation is a punishment"
+    ],
+    "ans": 0,
+    "exp": "Apni marzi se nokri chorna Resignation (isteefa) hai; idare ki taraf se nokri khatam karna Termination hai."
+  },
+  {
+    "id": 964,
+    "q": "What is the difference between 'Wages' and 'Salary'?",
+    "options": [
+      "Salary is paid daily",
+      "Wages are only for executives",
+      "Wages are typically paid hourly/daily based on hours or output (daily wagers); Salary is a fixed monthly compensation paid to regular/contract staff",
+      "There is no difference"
+    ],
+    "ans": 2,
+    "exp": "Daily/hourly ujrat ko Wages kehte hain jabke mahana muqarrara tankhwah Salary kehlati hai."
+  },
+  {
+    "id": 965,
+    "q": "What is the difference between 'Data' and 'Information' in office reporting?",
+    "options": [
+      "Information is raw numbers",
+      "Data consists of raw, unprocessed facts/figures; Information is processed, organized data that is meaningful for decision-making",
+      "Data is always a PDF",
+      "There is no difference"
+    ],
+    "ans": 1,
+    "exp": "Kacha record (raw figures) Data hai; jab use tarteeb de kar report banayi jaye to woh Information ban jati hai."
+  },
+  {
+    "id": 966,
+    "q": "What is the difference between 'Filing' and 'Indexing'?",
+    "options": [
+      "Indexing destroys files",
+      "Filing is the actual physical/digital storage of records; Indexing is the guide/pointer system used to locate those files quickly",
+      "There is no difference",
+      "Filing needs no folders"
+    ],
+    "ans": 1,
+    "exp": "Files ko rakhna = Filing; unhein foran dhoondne ka nizam = Indexing."
+  },
+  {
+    "id": 967,
+    "q": "What is the difference between 'Corrigendum' and 'Addendum'?",
+    "options": [
+      "Corrigendum corrects an error in an earlier document; Addendum adds new extra information/clauses to it",
+      "Addendum cancels the document",
+      "Corrigendum adds new pages only",
+      "There is no difference"
+    ],
+    "ans": 0,
+    "exp": "Ghalti theek karna = Corrigendum; nayi baat ya shart shamil karna = Addendum."
+  },
+  {
+    "id": 968,
+    "q": "What is the difference between 'Audit' and 'Accounting'?",
+    "options": [
+      "Accounting is done by AGP",
+      "There is no difference",
+      "Audit happens before transactions",
+      "Accounting records and summarizes financial transactions daily; Audit independently verifies those records for accuracy and compliance"
+    ],
+    "ans": 3,
+    "exp": "Hisab-kitab likhna = Accounting; us hisab ki ghair-janibdar jaanch = Audit."
+  },
+  {
+    "id": 969,
+    "q": "What is the difference between 'Quotation' and 'Tender (Bid)'?",
+    "options": [
+      "There is no difference",
+      "Tender is verbal",
+      "Quotation is an informal/simple price offer for smaller purchases (RFQ); Tender is a formal sealed competitive bid for larger public procurements",
+      "Quotation is only for construction"
+    ],
+    "ans": 2,
+    "exp": "Choti khareedari mein Quotation (RFQ) li jati hai; bari khareedari mein akhbar/E-PADS ke zariye formal Tender hota hai."
+  },
+  {
+    "id": 970,
+    "q": "What is the difference between 'Public Relations (PR)' and 'Advertising'?",
+    "options": [
+      "Advertising is paid promotional space controlled by the buyer; PR builds earned credibility, goodwill, and positive media/public relationships",
+      "PR is always paid ads only",
+      "There is no difference",
+      "Advertising is free"
+    ],
+    "ans": 0,
+    "exp": "Advertising paise de kar ishtihar lagana hai; PR idare ki sakh, media relations aur awami aitemad banana hai."
+  },
+  {
+    "id": 971,
+    "q": "What is the difference between 'Leadership' and 'Management'?",
+    "options": [
+      "Leadership focuses on inspiring vision and guiding change; Management focuses on planning, organizing, budgeting, and maintaining smooth systems",
+      "There is no difference",
+      "Leaders never plan",
+      "Managers never lead"
+    ],
+    "ans": 0,
+    "exp": "Management system aur processes ko theek chalati hai; Leadership vision deti hai aur logon mein jazba paida karti hai."
+  },
+  {
+    "id": 972,
+    "q": "What is the difference between 'Centralization' and 'Decentralization'?",
+    "options": [
+      "Centralization concentrates decision-making authority at the top; Decentralization distributes decision-making authority to lower levels/campuses",
+      "Centralization has no boss",
+      "There is no difference",
+      "Decentralization means chaos"
+    ],
+    "ans": 0,
+    "exp": "Centralization mein sare ikhtiyarat top par hote hain; Decentralization mein sub-campuses aur departments ko bhi faisle ka ikhtiyar milta hai."
+  },
+  {
+    "id": 973,
+    "q": "What is the difference between 'Formal Authority' and 'Informal Influence'?",
+    "options": [
+      "Formal Authority flows downward from official rank; Informal Influence flows in any direction based on trust, expertise, and relationships",
+      "Formal authority flows upward",
+      "Informal influence is illegal",
+      "There is no difference"
+    ],
+    "ans": 0,
+    "exp": "Formal authority uhday se aati hai; Informal influence achay kirdar, ilm aur rabton se banti hai."
+  },
+  {
+    "id": 974,
+    "q": "What is the difference between 'Short-Term Planning' and 'Long-Term Planning'?",
+    "options": [
+      "Long-term is 1 week",
+      "Short-term is 10 years",
+      "Short-Term covers up to 1 year (annual budgets, semester schedules); Long-Term covers 3–5+ years (strategic growth, new campuses)",
+      "There is no difference"
+    ],
+    "ans": 2,
+    "exp": "Salana budget aur semester plan Short-Term hain; 5-saala University Strategic Plan Long-Term hai."
+  },
+  {
+    "id": 975,
+    "q": "What is the difference between 'Internal Recruitment' and 'External Recruitment'?",
+    "options": [
+      "There is no difference",
+      "Internal fills vacancies via promotion/transfer of existing staff; External attracts fresh candidates from outside the organization via public ads",
+      "External is only for clerks",
+      "Internal is illegal in universities"
+    ],
+    "ans": 1,
+    "exp": "Maujooda staff ko promote/transfer karna Internal Recruitment hai; akhbar/NTS ke zariye naye logon ko bharti karna External Recruitment hai."
+  },
+  {
+    "id": 976,
+    "q": "What is the difference between 'Grievance' and 'Complaint'?",
+    "options": [
+      "There is no difference",
+      "A Complaint is an informal expression of dissatisfaction; a Grievance is a formal written dispute filed under official HR/service rules",
+      "Complaint is always in court",
+      "Grievance is only verbal"
+    ],
+    "ans": 1,
+    "exp": "Aam shikayat Complaint hai; jab woh qanooni/HR rules ke tehat tehreeri shakal mein darj ho to Grievance ban jati hai."
+  },
+  {
+    "id": 977,
+    "q": "What is the difference between 'Arbitration' and 'Mediation'?",
+    "options": [
+      "Arbitration has no decision",
+      "There is no difference",
+      "Mediation is binding by force",
+      "In Mediation, the neutral third party helps sides agree voluntarily; in Arbitration, the arbitrator hears both sides and issues a binding decision"
+    ],
+    "ans": 3,
+    "exp": "Mediation mein sulah karwai jati hai (voluntary); Arbitration mein salis (arbitrator) ka faisla dono par lazmi (binding) hota hai."
+  },
+  {
+    "id": 978,
+    "q": "What is the difference between 'Effectiveness' and 'Productivity'?",
+    "options": [
+      "There is no difference",
+      "Effectiveness ignores goals",
+      "Effectiveness is achieving the intended goal; Productivity is the ratio of output produced per unit of input (time, staff, cost)",
+      "Productivity ignores output"
+    ],
+    "ans": 2,
+    "exp": "Maqsad pana = Effectiveness; kam waqt aur wasail mein zyada output nikalna = Productivity."
+  },
+  {
+    "id": 979,
+    "q": "What is the difference between 'Directing' and 'Controlling'?",
+    "options": [
+      "Directing guides, motivates, and instructs staff to perform tasks; Controlling measures actual results against standards and corrects deviations",
+      "Controlling happens before planning",
+      "Directing is auditing",
+      "There is no difference"
+    ],
+    "ans": 0,
+    "exp": "Kaam karwana aur rahnumai dena = Directing; kaam ko standard se check kar ke islah karna = Controlling."
+  },
+  {
+    "id": 980,
+    "q": "What is the difference between 'Standing Committee' and 'Ad-Hoc Committee'?",
+    "options": [
+      "Standing Committee is permanent for ongoing duties (e.g., Finance Committee); Ad-Hoc Committee is temporary for one specific task and dissolves once done",
+      "Ad-Hoc Committee is permanent",
+      "There is no difference",
+      "Standing Committee meets standing up"
+    ],
+    "ans": 0,
+    "exp": "Mustaqil committee = Standing Committee; kisi ek khas maslay ya inquiry ke liye aarzi committee = Ad-Hoc Committee."
+  },
+  {
+    "id": 981,
+    "q": "What is the difference between 'Confidential' and 'Restricted' security classifications?",
+    "options": [
+      "There is no difference",
+      "Confidential is a higher level whose unauthorized disclosure would harm institutional/state interests; Restricted is lower-level 'need-to-know' internal circulation",
+      "Both are public",
+      "Restricted is higher than Top Secret"
+    ],
+    "ans": 1,
+    "exp": "Security tarteeb (kam se zyada): Restricted < Confidential < Secret < Top Secret."
+  },
+  {
+    "id": 982,
+    "q": "What is the difference between 'Hard Skills' and 'Soft Skills' for a Liaison Officer?",
+    "options": [
+      "There is no difference",
+      "Soft skills are computer coding",
+      "Hard Skills are technical abilities (MS Office, drafting, PPRA rules); Soft Skills are interpersonal traits (communication, empathy, tact, teamwork)",
+      "Hard skills are smiling"
+    ],
+    "ans": 2,
+    "exp": "Drafting, Excel aur rules Hard Skills hain; communication, diplomacy aur teamwork Soft Skills hain."
+  },
+  {
+    "id": 983,
+    "q": "What is the difference between 'Proactive' and 'Reactive' management?",
+    "options": [
+      "There is no difference",
+      "Proactive ignores planning",
+      "Proactive anticipates and prevents problems early; Reactive waits until a crisis happens and then responds",
+      "Reactive is always better"
+    ],
+    "ans": 2,
+    "exp": "Pehle se tayyari karna = Proactive; nuqsan hone ke baad bhag-daur karna = Reactive."
+  },
+  {
+    "id": 984,
+    "q": "What is the difference between 'Equality' and 'Equity' in workplace administration?",
+    "options": [
+      "There is no difference",
+      "Equity means favoritism",
+      "Equality is unfair always",
+      "Equality gives everyone the exact same resource; Equity provides fair, tailored support based on individual needs/circumstances (e.g., wheelchair ramp for disabled staff)"
+    ],
+    "ans": 3,
+    "exp": "Equality = sab ko barabar dena; Equity = zaroorat ke mutabiq insaf-pasandana sahulat dena (jaise special persons ke liye ramp)."
+  },
+  {
+    "id": 985,
+    "q": "What is the difference between 'Output' and 'Outcome' in public sector reporting?",
+    "options": [
+      "There is no difference",
+      "Output is the immediate tangible product (e.g., 50 workshops held); Outcome is the real long-term impact/change (e.g., 80% graduates employed)",
+      "Output is long-term impact",
+      "Outcome is counting chairs"
+    ],
+    "ans": 1,
+    "exp": "Kitne workshops hue = Output; un workshops se kitna asli fayda/tabdeeli aayi = Outcome."
+  },
+  {
+    "id": 986,
+    "q": "What does 'MIS' stand for in executive decision support?",
+    "options": [
+      "Management Information System",
+      "Manual Indexing Sheet",
+      "Monthly Income Statement",
+      "Main Internet Server"
+    ],
+    "ans": 0,
+    "exp": "MIS (Management Information System) data ko jama kar ke managers ko timely reports aur dashboards deta hai."
+  },
+  {
+    "id": 987,
+    "q": "What does 'ERP' stand for in large universities and organizations?",
+    "options": [
+      "Emergency Repair Plan",
+      "Enterprise Resource Planning (integrating Finance, HR, Procurement, and Student records in one system)",
+      "External Reporting Portal",
+      "Executive Record Policy"
+    ],
+    "ans": 1,
+    "exp": "ERP software idare ke tamam shobon (HR, Finance, Store, Academics) ko ek hi database se jor deta hai."
+  },
+  {
+    "id": 988,
+    "q": "In executive reporting, which chart type is BEST for showing trends over time (e.g., university enrollment growth from 2020 to 2026)?",
+    "options": [
+      "Word Cloud",
+      "Line Chart",
+      "Scatter Plot only",
+      "Pie Chart"
+    ],
+    "ans": 1,
+    "exp": "Waqt ke sath tabdeeli (trends over time) dikhane ke liye Line Chart sab se behtar hota hai."
+  },
+  {
+    "id": 989,
+    "q": "Which chart type is BEST for showing percentage shares of a single whole (e.g., budget split across Salaries, Utilities, and Development)?",
+    "options": [
+      "Line Chart",
+      "Flowchart",
+      "Pie Chart (or Donut Chart)",
+      "Gantt Chart"
+    ],
+    "ans": 2,
+    "exp": "Kisi ek kul (100% budget) ke mukhtalif hissay dikhane ke liye Pie Chart istemal hota hai."
+  },
+  {
+    "id": 990,
+    "q": "Which chart type is BEST for comparing quantities across distinct categories (e.g., student count in 6 different departments)?",
+    "options": [
+      "Map Chart",
+      "Organization Chart",
+      "Bar / Column Chart",
+      
