@@ -1,0 +1,576 @@
+[
+  {
+    "id": 201,
+    "q": "Who coined the famous administrative acronym 'POSDCORB'?",
+    "options": [
+      "Luther Gulick",
+      "Max Weber",
+      "Frederick Taylor",
+      "Henri Fayol"
+    ],
+    "ans": 0,
+    "exp": "Luther Gulick ne 1937 mein POSDCORB (Planning, Organizing, Staffing, Directing, Coordinating, Reporting, Budgeting) diya."
+  },
+  {
+    "id": 202,
+    "q": "In the acronym 'POSDCORB', what does the 'CO' stand for?",
+    "options": [
+      "Contracting",
+      "Coordinating",
+      "Communicating",
+      "Controlling"
+    ],
+    "ans": 1,
+    "exp": "POSDCORB mein CO ka matlab Coordinating hai, yani mukhtalif shobon ke kaam mein rabt paida karna."
+  },
+  {
+    "id": 203,
+    "q": "Henri Fayol's principle of 'Scalar Chain' refers to:",
+    "options": [
+      "Salary increments",
+      "The formal line of authority running from the highest rank to the lowest rank",
+      "Measuring office area",
+      "Filing speed"
+    ],
+    "ans": 1,
+    "exp": "Scalar Chain ka matlab top management se neeche staff tak authority aur communication ka seedha silsila hai."
+  },
+  {
+    "id": 204,
+    "q": "What does Henri Fayol's principle 'Esprit de Corps' emphasize?",
+    "options": [
+      "Team spirit, harmony, and unity among employees",
+      "Strict punishment",
+      "Individual competition",
+      "Cost cutting"
+    ],
+    "ans": 0,
+    "exp": "Esprit de Corps (French) ka matlab team spirit aur ittehad hai ('Union is strength')."
+  },
+  {
+    "id": 205,
+    "q": "Which management principle states that 'a place for everything and everything in its place'?",
+    "options": [
+      "Order",
+      "Equity",
+      "Discipline",
+      "Initiative"
+    ],
+    "ans": 0,
+    "exp": "Fayol ka principle of 'Order' kehta hai ke har cheez aur har shakhs apni sahi jagah par hona chahiye."
+  },
+  {
+    "id": 206,
+    "q": "According to Henri Fayol, 'Authority' must always be accompanied by:",
+    "options": [
+      "A private car",
+      "Commensurate Responsibility",
+      "Higher age",
+      "Extra leave"
+    ],
+    "ans": 1,
+    "exp": "Authority aur Responsibility sath sath chalte hain — jitna ikhtiyar diya jaye utni hi zimmedari honi chahiye."
+  },
+  {
+    "id": 207,
+    "q": "What is 'Gang Plank' in Henri Fayol's management theory?",
+    "options": [
+      "A disciplinary penalty",
+      "A wooden desk",
+      "A promotion ladder",
+      "A direct horizontal communication shortcut between two peers in urgent cases without going up the full chain"
+    ],
+    "ans": 3,
+    "exp": "Gang Plank do barabar darjay ke officers ko hangami surat mein seedha rabta karne ki ijazat deta hai taake waqt bache."
+  },
+  {
+    "id": 208,
+    "q": "Who is known as the 'Father of Scientific Management'?",
+    "options": [
+      "Peter Drucker",
+      "Henri Fayol",
+      "Elton Mayo",
+      "Frederick W. Taylor"
+    ],
+    "ans": 3,
+    "exp": "Frederick Winslow Taylor ne Scientific Management (time & motion study, efficiency) mutarif karwaya."
+  },
+  {
+    "id": 209,
+    "q": "Who developed the theory of 'Bureaucracy' characterized by strict rules, hierarchy, and impersonal administration?",
+    "options": [
+      "Abraham Maslow",
+      "Max Weber",
+      "Chester Barnard",
+      "Douglas McGregor"
+    ],
+    "ans": 1,
+    "exp": "German sociologist Max Weber ne Bureaucracy ka model pesh kiya jo sarkari idaron ki buniyad hai."
+  },
+  {
+    "id": 210,
+    "q": "In Maslow's Hierarchy of Needs, which level sits at the very base (most basic needs)?",
+    "options": [
+      "Esteem needs",
+      "Social belonging",
+      "Self-actualization",
+      "Physiological needs (food, shelter, salary for survival)"
+    ],
+    "ans": 3,
+    "exp": "Maslow ke mutabiq sab se buniyadi zarooriyat Physiological needs (roti, kapra, makan, tankhwah) hoti hain."
+  },
+  {
+    "id": 211,
+    "q": "What is the highest level in Maslow's Hierarchy of Needs?",
+    "options": [
+      "Social needs",
+      "Esteem needs",
+      "Safety needs",
+      "Self-Actualization (achieving one's full potential)"
+    ],
+    "ans": 3,
+    "exp": "Maslow pyramid ki choti par Self-Actualization hota hai, yani apni poori salahiyat ko pana."
+  },
+  {
+    "id": 212,
+    "q": "In Herzberg's Two-Factor Theory, salary, working conditions, and company policies are classified as:",
+    "options": [
+      "Hygiene (Maintenance) factors",
+      "Leadership traits",
+      "Motivators",
+      "Self-actualizers"
+    ],
+    "ans": 0,
+    "exp": "Hygiene factors ki kami dissatisfaction paida karti hai, jabke recognition aur growth asal Motivators hote hain."
+  },
+  {
+    "id": 213,
+    "q": "Douglas McGregor's 'Theory X' assumes that employees:",
+    "options": [
+      "Dislike work and must be closely supervised or coerced",
+      "Love work naturally",
+      "Need no guidance",
+      "Are always self-motivated"
+    ],
+    "ans": 0,
+    "exp": "Theory X manfi soch hai ke mulazim kaam se bhaagte hain aur sakht nigrani zaroori hai; Theory Y iska ulat (musbat) hai."
+  },
+  {
+    "id": 214,
+    "q": "Which leadership style involves consulting subordinates and encouraging their participation in decision-making?",
+    "options": [
+      "Dictatorial",
+      "Laissez-faire",
+      "Democratic (Participative)",
+      "Autocratic"
+    ],
+    "ans": 2,
+    "exp": "Democratic leader team se mashwara kar ke aur unhein shamil kar ke faisle karta hai."
+  },
+  {
+    "id": 215,
+    "q": "Which leadership style gives maximum freedom to experienced employees with minimal interference?",
+    "options": [
+      "Autocratic",
+      "Transactional",
+      "Bureaucratic",
+      "Laissez-faire (Delegative)"
+    ],
+    "ans": 3,
+    "exp": "Laissez-faire ('let them do') style mein mahir staff ko kaam karne ki poori azaadi di jati hai."
+  },
+  {
+    "id": 216,
+    "q": "When is an 'Autocratic' leadership style actually most effective?",
+    "options": [
+      "During social picnics",
+      "During emergencies or crises requiring immediate, decisive action",
+      "When managing senior researchers",
+      "During creative brainstorming"
+    ],
+    "ans": 1,
+    "exp": "Hangami halat (crisis) mein jahan fori faisla zaroori ho, wahan Autocratic style sab se tez kaam karta hai."
+  },
+  {
+    "id": 217,
+    "q": "What does 'MBO' stand for in management (popularized by Peter Drucker)?",
+    "options": [
+      "Manual of Business Operations",
+      "Management By Orders",
+      "Monthly Budget Outline",
+      "Management By Objectives"
+    ],
+    "ans": 3,
+    "exp": "MBO (Management By Objectives) mein manager aur employee mil kar wazeh targets set karte hain aur un par performance check hoti hai."
+  },
+  {
+    "id": 218,
+    "q": "What is the key difference between a 'Job Description' and a 'Job Specification'?",
+    "options": [
+      "Job Description lists duties/responsibilities of the post, while Job Specification lists required qualifications/skills of the person",
+      "Job Specification is a salary slip",
+      "Job Description is only for clerks",
+      "They are identical"
+    ],
+    "ans": 0,
+    "exp": "Job Description kaam ki tafseel batata hai, jabke Job Specification ummeedwar ki taleem, tajurba aur skills batata hai."
+  },
+  {
+    "id": 219,
+    "q": "What is 'Induction' (Orientation) in HR management?",
+    "options": [
+      "Introducing a newly hired employee to the organization's rules, culture, and colleagues",
+      "Promoting a clerk",
+      "Firing an employee",
+      "Auditing accounts"
+    ],
+    "ans": 0,
+    "exp": "Naye mulazim ko idare ke qawaneen, mahol aur team se mutarif karwana Induction/Orientation kehlata hai."
+  },
+  {
+    "id": 220,
+    "q": "Can a manager delegate 'Accountability' along with authority?",
+    "options": [
+      "Only on Fridays",
+      "No — authority and tasks can be delegated, but final accountability always remains with the manager",
+      "Yes, completely",
+      "Only in writing"
+    ],
+    "ans": 1,
+    "exp": "Management ka buniyadi usool hai ke ikhtiyar (authority) aage diya ja sakta hai, lekin aakhri jawab-dehi (accountability) manager ki hi rehti hai."
+  },
+  {
+    "id": 221,
+    "q": "What is 'Decentralization' in an organization?",
+    "options": [
+      "Removing all managers",
+      "Keeping all power with one person",
+      "Closing all regional campuses",
+      "Systematic delegation of decision-making authority to lower levels across the organization"
+    ],
+    "ans": 3,
+    "exp": "Decentralization mein faisla-sazi ke ikhtiyarat sirf head office tak mehdood nahi rehte balkay neeche units/campuses ko bhi diye jate hain."
+  },
+  {
+    "id": 222,
+    "q": "Which management function involves comparing actual performance with set standards and taking corrective action?",
+    "options": [
+      "Controlling",
+      "Staffing",
+      "Planning",
+      "Recruiting"
+    ],
+    "ans": 0,
+    "exp": "Controlling mein check kiya jata hai ke kaam plan ke mutabiq ho raha hai ya nahi, aur ghalti hone par islah ki jati hai."
+  },
+  {
+    "id": 223,
+    "q": "What is '360-Degree Performance Appraisal'?",
+    "options": [
+      "Feedback collected from supervisors, peers, subordinates, and self-assessment",
+      "An annual exam",
+      "Evaluation only by the boss",
+      "A circular office desk"
+    ],
+    "ans": 0,
+    "exp": "360-Degree appraisal mein mulazim ki karkardagi ka jaiza boss, sathiyon, matayhat staff aur khud us se liya jata hai."
+  },
+  {
+    "id": 224,
+    "q": "What is the 'Halo Effect' error in performance appraisal or interviews?",
+    "options": [
+      "Allowing one positive trait of a person to bias the overall evaluation favorably",
+      "Comparing salaries",
+      "Using bright lights",
+      "Evaluating too late"
+    ],
+    "ans": 0,
+    "exp": "Halo Effect mein interviewer ya boss kisi ek achi khoobi ki wajah se baqi sab pehluon mein bhi zyada number de deta hai."
+  },
+  {
+    "id": 225,
+    "q": "What is 'Line Authority' vs 'Staff Authority'?",
+    "options": [
+      "Line authority is only for factories",
+      "There is no difference",
+      "Staff managers fire Line managers",
+      "Line managers give direct orders in the main chain of command; Staff managers provide specialized advice and support"
+    ],
+    "ans": 3,
+    "exp": "Line officers seedhe orders dete hain, jabke Staff officers (jaise Legal Advisor ya HR specialist) mashwara aur support dete hain."
+  },
+  {
+    "id": 226,
+    "q": "What is 'Job Rotation'?",
+    "options": [
+      "Spinning office chairs",
+      "Reducing working hours",
+      "Periodically moving employees across different sections/tasks to broaden skills and reduce monotony",
+      "Working night shifts only"
+    ],
+    "ans": 2,
+    "exp": "Job Rotation mein staff ko mukhtalif sections mein kaam ka mauqa diya jata hai taake woh har kaam seekh sakein."
+  },
+  {
+    "id": 227,
+    "q": "What is 'Division of Work' (Specialization)?",
+    "options": [
+      "Dividing salaries equally",
+      "Working half-day",
+      "Splitting an office building",
+      "Breaking complex work into smaller specialized tasks to increase speed and accuracy"
+    ],
+    "ans": 3,
+    "exp": "Kaam ko chote hisson mein baant kar mahir logon ko dene se speed aur quality dono barhti hain."
+  },
+  {
+    "id": 228,
+    "q": "What does 'SWOT' analysis stand for in strategic planning?",
+    "options": [
+      "Systems, Workflows, Orders, Targets",
+      "Safety, Welfare, Organization, Training",
+      "Strengths, Weaknesses, Opportunities, Threats",
+      "Staff, Work, Office, Time"
+    ],
+    "ans": 2,
+    "exp": "SWOT mein Strengths & Weaknesses (andarooni) aur Opportunities & Threats (bairooni) awamil ka jaiza liya jata hai."
+  },
+  {
+    "id": 229,
+    "q": "What is 'Benchmarking' in administrative quality improvement?",
+    "options": [
+      "Setting exam dates",
+      "Buying wooden benches",
+      "Marking attendance",
+      "Measuring an organization's processes against the best-performing institutions to improve"
+    ],
+    "ans": 3,
+    "exp": "Behtareen idaron ke meyar se apne idare ka muwazna kar ke behtari lana Benchmarking kehlata hai."
+  },
+  {
+    "id": 230,
+    "q": "What is 'Span of Management' narrowed by?",
+    "options": [
+      "Clear SOPs",
+      "Highly trained staff",
+      "Complex, non-routine tasks requiring close supervision",
+      "Very simple routine work"
+    ],
+    "ans": 2,
+    "exp": "Jab kaam pecheeda (complex) ho aur zyada nigrani chahiye ho to ek boss kam logon ko supervise kar sakta hai (Narrow Span)."
+  },
+  {
+    "id": 231,
+    "q": "What is 'Management by Exception'?",
+    "options": [
+      "Working only on holidays",
+      "Giving exceptions to friends",
+      "Ignoring all employees",
+      "Managers focus their attention mainly on significant deviations from plans rather than routine matters"
+    ],
+    "ans": 3,
+    "exp": "Rozmarrah kaam staff par chor kar sirf ahem masail ya bari kharabiyon par manager ka tawajjo dena Management by Exception hai."
+  },
+  {
+    "id": 232,
+    "q": "Which of the following is the FIRST step in the planning process?",
+    "options": [
+      "Hiring staff",
+      "Setting clear objectives/goals",
+      "Purchasing furniture",
+      "Conducting an audit"
+    ],
+    "ans": 1,
+    "exp": "Kisi bhi planning ka sab se pehla qadam wazeh maqasid (objectives) tay karna hota hai."
+  },
+  {
+    "id": 233,
+    "q": "What is 'On-the-Job Training (OJT)'?",
+    "options": [
+      "Attending a wedding",
+      "Learning job skills directly at the workplace while performing actual duties under supervision",
+      "Studying abroad for 4 years",
+      "Reading a newspaper"
+    ],
+    "ans": 1,
+    "exp": "Kaam ke dauran hi senior ki nigrani mein practical training lena On-the-Job Training kehlata hai."
+  },
+  {
+    "id": 234,
+    "q": "What is 'Morale' in an office workplace?",
+    "options": [
+      "The building height",
+      "The office furniture value",
+      "The overall attitude, confidence, and enthusiasm of employees toward their work and organization",
+      "The total budget"
+    ],
+    "ans": 2,
+    "exp": "High morale ka matlab hai ke staff pur-aitemad, khush aur dil laga kar kaam kar raha hai."
+  },
+  {
+    "id": 235,
+    "q": "What is an 'Organizational Chart (Organogram)'?",
+    "options": [
+      "A pie chart of expenses",
+      "A calendar",
+      "A visual diagram showing the structure, hierarchy, and reporting relationships of an organization",
+      "A seating plan for exams"
+    ],
+    "ans": 2,
+    "exp": "Organogram se foran pata chalta hai ke idare mein kaun sa uhda kis ke neeche aur kis ko report karta hai."
+  },
+  {
+    "id": 236,
+    "q": "In the Eisenhower Time Management Matrix, tasks that are 'Urgent AND Important' should be:",
+    "options": [
+      "Delegated blindly",
+      "Done immediately (Do First)",
+      "Postponed for a month",
+      "Deleted"
+    ],
+    "ans": 1,
+    "exp": "Eisenhower Matrix ke mutabiq jo kaam Urgent aur Important dono hon unhein sab se pehle foran karna chahiye."
+  },
+  {
+    "id": 237,
+    "q": "In the Eisenhower Matrix, tasks that are 'Important but NOT Urgent' (like long-term planning) should be:",
+    "options": [
+      "Ignored",
+      "Eliminated",
+      "Done only at midnight",
+      "Scheduled properly (Plan/Schedule)"
+    ],
+    "ans": 3,
+    "exp": "Important lekin non-urgent kaamon ko proper time table mein schedule karna chahiye taake woh crisis na banein."
+  },
+  {
+    "id": 238,
+    "q": "What does the 'Pareto Principle' (80/20 Rule) state in productivity?",
+    "options": [
+      "Spend 80% time in meetings",
+      "20% staff do nothing",
+      "Roughly 80% of results come from 20% of the most vital efforts/causes",
+      "Work 80 hours a week"
+    ],
+    "ans": 2,
+    "exp": "80/20 rule kehta hai ke 20% ahem tareen kaam aap ke 80% natayej paida karte hain, is liye un par focus karein."
+  },
+  {
+    "id": 239,
+    "q": "In goal setting, what does the acronym 'SMART' stand for?",
+    "options": [
+      "Simple, Modern, Active, Ready, Tall",
+      "Strict, Managed, Annual, Regular, Tested",
+      "Short, Medium, Advanced, Rapid, Timed",
+      "Specific, Measurable, Achievable, Relevant, Time-bound"
+    ],
+    "ans": 3,
+    "exp": "Behtareen goals hamesha Specific, Measurable, Achievable, Relevant aur Time-bound (SMART) hote hain."
+  },
+  {
+    "id": 240,
+    "q": "Habitually delaying important tasks until the last minute is known as:",
+    "options": [
+      "Procrastination",
+      "Delegation",
+      "Automation",
+      "Prioritization"
+    ],
+    "ans": 0,
+    "exp": "Aaj ka kaam kal par talne ki aadat ko Procrastination kehte hain, jo time management ka sab se bara dushman hai."
+  },
+  {
+    "id": 241,
+    "q": "Which conflict resolution style seeks a 'Win-Win' solution that satisfies both parties fully?",
+    "options": [
+      "Competing",
+      "Accommodating",
+      "Collaborating",
+      "Avoiding"
+    ],
+    "ans": 2,
+    "exp": "Collaborating mein dono fareeq mil kar aisa hal nikalte hain jis se dono ka fayda (Win-Win) ho."
+  },
+  {
+    "id": 242,
+    "q": "In conflict management, 'Compromising' means:",
+    "options": [
+      "Calling the police",
+      "Both sides give up something to reach a mutually acceptable middle ground",
+      "Running away from the issue",
+      "One side wins everything"
+    ],
+    "ans": 1,
+    "exp": "Compromise mein dono fareeq thora thora peeche hat kar darmiyana rasta nikal lete hain."
+  },
+  {
+    "id": 243,
+    "q": "What is 'Mediation' in workplace conflict resolution?",
+    "options": [
+      "A court trial",
+      "Suspending both employees",
+      "Writing a press release",
+      "A neutral third party helping two disputing parties reach a voluntary agreement"
+    ],
+    "ans": 3,
+    "exp": "Mediation mein ek ghair-janibdar (neutral) teesra shakhs dono fareeqon mein sulah karwane mein madad karta hai."
+  },
+  {
+    "id": 244,
+    "q": "What is 'Active Listening'?",
+    "options": [
+      "Interrupting the speaker to give advice",
+      "Hearing background noise",
+      "Looking at your phone while nodding",
+      "Fully concentrating, understanding, responding thoughtfully, and remembering what is said"
+    ],
+    "ans": 3,
+    "exp": "Active listening mein poori tawajjo se baat sunna, samajhna aur munasib feedback dena shamil hai."
+  },
+  {
+    "id": 245,
+    "q": "What is 'Emotional Intelligence (EQ)' in an executive or liaison role?",
+    "options": [
+      "Never showing any expression",
+      "High math speed",
+      "The ability to understand, manage, and use one's own emotions and empathize with others effectively",
+      "Memorizing dictionary words"
+    ],
+    "ans": 2,
+    "exp": "EQ ka matlab apne jazbaat par qabu rakhna aur doosron ke jazbaat ko samajh kar behtar rawaiya ikhtiyar karna hai."
+  },
+  {
+    "id": 246,
+    "q": "What is a 'Grievance' in HR and office administration?",
+    "options": [
+      "A training certificate",
+      "A holiday notice",
+      "A salary raise",
+      "A formal complaint by an employee regarding unfair treatment, working conditions, or policy violation"
+    ],
+    "ans": 3,
+    "exp": "Mulazim ki taraf se kisi na-insafi ya maslay ki rasmi shikayat ko Grievance kehte hain."
+  },
+  {
+    "id": 247,
+    "q": "What is 'Ergonomics' in office management?",
+    "options": [
+      "The study of office economics",
+      "Designing office furniture, chairs, and workstations to fit human posture, comfort, and efficiency",
+      "Counting stationery",
+      "Saving electricity"
+    ],
+    "ans": 1,
+    "exp": "Ergonomics ka maqsad kursi, desk aur computer screen ko aise design karna hai ke mulazim ko kamar/aankh ki thakan na ho."
+  },
+  {
+    "id": 248,
+    "q": "What is the main advantage of an 'Open-Plan Office' layout?",
+    "options": [
+      "No need for desks",
+      "Higher construction cost",
+      "Better space utilization, easier supervision, and faster communication among staff",
+      "Complete soundproofing and privacy"
+    ],
+    "ans": 2,
+    "exp": "Open office mein deewarein nahi hotin, jis se jag
