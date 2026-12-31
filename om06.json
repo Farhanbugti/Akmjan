@@ -1,0 +1,508 @@
+[
+  {
+    "id": 651,
+    "q": "In Secretariat procedure, what is a 'Weekly Arrears Statement'?",
+    "options": [
+      "An attendance sheet",
+      "A utility bill",
+      "A weekly report submitted by each section showing pending receipts and files older than a set number of days",
+      "A list of unpaid salaries"
+    ],
+    "ans": 2,
+    "exp": "Weekly Arrears Statement se senior officer ko pata chalta hai ke kis section mein kaun si files aur dak bina action ke pending pari hain."
+  },
+  {
+    "id": 652,
+    "q": "What is a 'Precedent Book' (or Precedent Register) maintained in an administrative office?",
+    "options": [
+      "A dispatch register",
+      "A register recording important past decisions and rulings so future similar cases are decided consistently",
+      "A book of historical stories",
+      "A guest book"
+    ],
+    "ans": 1,
+    "exp": "Precedent Book mein purane ahem faisle darj hote hain taake aainda us jaise cases mein yaksaniyat (consistency) rahe."
+  },
+  {
+    "id": 653,
+    "q": "When an official letter receives no reply, what is the standard sequence of follow-up reminders?",
+    "options": [
+      "Publish in newspaper first",
+      "Reminder I -> Reminder II -> Final Reminder / D.O. Letter",
+      "Cancel the file immediately",
+      "Send 10 copies on the same day"
+    ],
+    "ans": 1,
+    "exp": "Pehle Reminder I, phir Reminder II, aur jawab na aane par Final Reminder ya senior officer ki taraf se D.O. letter bheja jata hai."
+  },
+  {
+    "id": 654,
+    "q": "What should be done if an important office file goes missing?",
+    "options": [
+      "Ignore it and stay quiet",
+      "Close the office",
+      "Blame the peon without checking",
+      "Search thoroughly, check the File Movement Register, report immediately to the supervisor, and reconstruct a duplicate file if needed"
+    ],
+    "ans": 3,
+    "exp": "File gum hone par File Movement Register check kar ke foran senior ko ittila deni chahiye aur zaroorat parne par copies se file reconstruct ki jati hai."
+  },
+  {
+    "id": 655,
+    "q": "What is 'Docketing' vs 'Diarizing' in a Receipt & Issue (R&I) section?",
+    "options": [
+      "Diarizing is only for personal diaries",
+      "Docketing means destroying mail",
+      "They are completely unrelated to mail",
+      "Diarizing enters the letter into the Diary Register; Docketing stamps the receipt with diary number/date and places it on the relevant file"
+    ],
+    "ans": 3,
+    "exp": "R&I section mein aane wali dak ko Diary Register mein darj karna Diarizing aur us par stamp/file number lagana Docketing kehlata hai."
+  },
+  {
+    "id": 656,
+    "q": "On a standard government file cover, what key details MUST be clearly written?",
+    "options": [
+      "Staff phone numbers",
+      "File Number, Subject/Title, Year of opening, Department/Section name, and Security Classification",
+      "Only the clerk's name",
+      "Only the date"
+    ],
+    "ans": 1,
+    "exp": "File cover par File Number, wazeh Subject, Saal, Section ka naam aur Security Classification likhna lazmi hota hai."
+  },
+  {
+    "id": 657,
+    "q": "What is a 'Linked File' in Secretariat noting?",
+    "options": [
+      "A digital hyperlink only",
+      "A closed archive",
+      "Another related file placed underneath the main file for reference without merging their papers",
+      "A file tied with a chain"
+    ],
+    "ans": 2,
+    "exp": "Agar faisle ke liye kisi doosri file ka hawala zaroori ho to use main file ke neeche 'Linked File' ke tor par bandh kar pesh kiya jata hai."
+  },
+  {
+    "id": 658,
+    "q": "When a file becomes too bulky (e.g., over 150–200 pages), what is the proper office procedure?",
+    "options": [
+      "Close Volume I and open 'Volume II' with the same File Number, referencing Volume I",
+      "Buy a giant box",
+      "Tear out the old pages",
+      "Stop adding new letters"
+    ],
+    "ans": 0,
+    "exp": "File bhari hone par usi number ke sath Volume II khol liya jata hai aur Volume I ko record mein rakh diya jata hai."
+  },
+  {
+    "id": 659,
+    "q": "What does 'P.U.C.' flag signify when multiple flags (Flag A, Flag B, PUC) are attached to a file?",
+    "options": [
+      "A cancelled letter",
+      "The file cover",
+      "The oldest paper in the file",
+      "The specific current paper/letter under immediate consideration for decision"
+    ],
+    "ans": 3,
+    "exp": "PUC (Paper Under Consideration) woh taza paper hota hai jis par is waqt officer ka faisla matloob hai."
+  },
+  {
+    "id": 660,
+    "q": "What does 'F.R.' (Fresh Receipt) become once it is placed on the file for officer's decision?",
+    "options": [
+      "A closed file",
+      "The P.U.C. (Paper Under Consideration)",
+      "A Guard File",
+      "A Dispatch Register"
+    ],
+    "ans": 1,
+    "exp": "Naya aane wala letter pehle Fresh Receipt (FR) hota hai, aur jab file mein lag kar action ke liye pesh ho to PUC ban jata hai."
+  },
+  {
+    "id": 661,
+    "q": "In Secretariat Instructions, what is a 'Routine Note'?",
+    "options": [
+      "A permanent policy note",
+      "A budget speech",
+      "A gazette notification",
+      "A temporary informal note written on a separate slip for minor queries that is NOT kept permanently on the main note sheet"
+    ],
+    "ans": 3,
+    "exp": "Choti ya aarzi maloomat ke liye alag slip par likha gaya Routine Note file ke permanent record ka hissa nahi banta."
+  },
+  {
+    "id": 662,
+    "q": "What is 'Para-wise Comments' in legal or administrative files?",
+    "options": [
+      "Responding point-by-point (paragraph by paragraph) to a petition, audit para, or formal inquiry",
+      "Summarizing a book",
+      "Editing spelling only",
+      "Writing one long paragraph"
+    ],
+    "ans": 0,
+    "exp": "Adalati writ petition ya audit objection ka har paragraph ke samne alag factual jawab dena Para-wise Comments kehlata hai."
+  },
+  {
+    "id": 663,
+    "q": "What is a 'Self-Contained Note' (Summary for the VC / Syndicate)?",
+    "options": [
+      "A blank sheet",
+      "A complete, standalone note giving background, rules, financial impact, and clear recommendations so the authority can decide without reading the whole file",
+      "A 1-line sticky note",
+      "A personal letter"
+    ],
+    "ans": 1,
+    "exp": "Self-contained note mein poori kahani, rules aur options mukhtasar likhe hote hain taake VC ya Syndicate foran faisla kar sake."
+  },
+  {
+    "id": 664,
+    "q": "When an officer initials or signs a Note Sheet, what MUST be written directly below the signature?",
+    "options": [
+      "Phone number",
+      "Date (and designation/stamp if not pre-printed)",
+      "Home address",
+      "Salary scale"
+    ],
+    "ans": 1,
+    "exp": "Note sheet par dastakhat ke sath tareekh (date) likhna lazmi hai taake file ki movement aur timeline ka qanooni saboot rahe."
+  },
+  {
+    "id": 665,
+    "q": "What is the 'R&I Section' in a university or government secretariat?",
+    "options": [
+      "Rules & Inspection",
+      "Receipt & Issue Section (central mailroom handling incoming and outgoing dak)",
+      "Records & Indexing",
+      "Research & Innovation"
+    ],
+    "ans": 1,
+    "exp": "R&I (Receipt & Issue) section idare ka markazi mailroom hota hai jahan tamam dak receive (diary) aur dispatch hoti hai."
+  },
+  {
+    "id": 666,
+    "q": "What is a 'Stamp Account Register' (Postage Register) used for?",
+    "options": [
+      "Counting files",
+      "Recording the purchase and daily use of postage stamps/courier charges for outgoing official mail",
+      "Collecting rare stamps",
+      "Recording rubber stamps"
+    ],
+    "ans": 1,
+    "exp": "Sarkari dak bhejne par lagne wale tickets aur courier akhrajat ka hisab Postage/Stamp Account Register mein rakha jata hai."
+  },
+  {
+    "id": 667,
+    "q": "Why should official drafts NEVER be altered with correction fluid (whitener) after being signed?",
+    "options": [
+      "It smells bad",
+      "Altering a signed document compromises its legal integrity and can be treated as tampering/forgery in audit",
+      "Whitener is expensive",
+      "It dries slowly"
+    ],
+    "ans": 1,
+    "exp": "Sign shuda document par whitener lagana qanooni tor par sakht mana hai; ghalti hone par naya draft ya corrigendum jari hota hai."
+  },
+  {
+    "id": 668,
+    "q": "What is 'Attestation' of a photocopy of an official document?",
+    "options": [
+      "Laminating it",
+      "Scanning it in color",
+      "Sending it by email",
+      "An authorized gazetted officer verifying it against the original and signing/stamping 'True Copy' or 'Attested'"
+    ],
+    "ans": 3,
+    "exp": "Asal document se mila kar gazetted officer ka mohar aur sign lagana Attestation kehlata hai."
+  },
+  {
+    "id": 669,
+    "q": "What does 'A.A.' or 'As Approved' written on a file usually indicate?",
+    "options": [
+      "Action Awaited",
+      "Action taken strictly according to the competent authority's approved orders",
+      "Audit Alert",
+      "Annual Account"
+    ],
+    "ans": 1,
+    "exp": "Approve shuda draft ya order par amal-daramad ke baad 'As Approved' ya 'Issued as approved' likh kar file record ki jati hai."
+  },
+  {
+    "id": 670,
+    "q": "What is a 'Register of Files' (File Register)?",
+    "options": [
+      "A master register listing every file opened in a section with its File Number, Subject, Opening Date, and Closing/Disposal status",
+      "A diary of incoming letters",
+      "A cash book",
+      "A list of staff names"
+    ],
+    "ans": 0,
+    "exp": "Section mein khulne wali har nayi file ko File Register mein darj kiya jata hai taake duplicate number na bane aur record mehfooz rahe."
+  },
+  {
+    "id": 671,
+    "q": "What is 'Docketing' of a file cover?",
+    "options": [
+      "Sending it to storage",
+      "Punching holes",
+      "Writing the diary number and date of each incoming receipt on the margin of the note sheet/correspondence",
+      "Tying it with string"
+    ],
+    "ans": 2,
+    "exp": "Note sheet par har aane wale receipt ka diary number aur date darj karna taake correspondence side se rabt bana rahe."
+  },
+  {
+    "id": 672,
+    "q": "When sending a 'Secret' or 'Top Secret' letter by post/courier, what is the 'Double Envelope System'?",
+    "options": [
+      "Placing the document in a sealed inner envelope marked 'Secret' with addressee's name, inside a plain outer envelope with only the official address",
+      "Using plastic bags",
+      "Sending two copies",
+      "Using two stamps"
+    ],
+    "ans": 0,
+    "exp": "Double Envelope System mein andar wale lifafay par 'Secret' likha hota hai aur bahar wala lifafa sada hota hai taake raste mein kisi ko shaq na ho."
+  },
+  {
+    "id": 673,
+    "q": "What is 'Oral Instruction' handling rule in government administration?",
+    "options": [
+      "Tell everyone verbally",
+      "Ignore all verbal orders",
+      "If a senior gives an important verbal order in urgency, execute it and promptly put it in writing on the file for formal confirmation",
+      "Never write it down"
+    ],
+    "ans": 2,
+    "exp": "Hangami zabani hukam (oral order) par amal ke sath hi use file par likh kar officer se formal confirmation (ratification) lena zaroori hai."
+  },
+  {
+    "id": 674,
+    "q": "What does 'B.U.' stand for in office file management?",
+    "options": [
+      "Budget Unit",
+      "Board Update",
+      "Bring Up (marking a file to be brought up again on a specific future date for follow-up)",
+      "Back Up"
+    ],
+    "ans": 2,
+    "exp": "B.U. (Bring Up) ke sath tareekh likh di jati hai (e.g., B.U. 15-01-2027) taake clerk us din file dobara pesh kare."
+  },
+  {
+    "id": 675,
+    "q": "What is a 'Call Book' (or Pending Cases Register)?",
+    "options": [
+      "A telephone directory",
+      "A salary book",
+      "A visitor log",
+      "A register tracking cases temporarily halted (e.g., awaiting court decision or HEC reply) so they are not forgotten"
+    ],
+    "ans": 3,
+    "exp": "Jo cases kisi bairooni jawab ya adalati faisle ke intezar mein ruke hon, unhein Call Book mein darj kar ke waqtan fa-waqtan review kiya jata hai."
+  },
+  {
+    "id": 676,
+    "q": "What is 'Indexing of Recorded Files'?",
+    "options": [
+      "Buying new shelves",
+      "Destroying closed files",
+      "Typing new drafts",
+      "Assigning subject keywords and index slips to closed files before sending them to the Central Record Room"
+    ],
+    "ans": 3,
+    "exp": "File band kar ke record room bhejne se pehle uski indexing ki jati hai taake saalon baad bhi woh foran mil sake."
+  },
+  {
+    "id": 677,
+    "q": "In official correspondence, what does 'D.O. Letter' NOT require that a formal Official Letter requires?",
+    "options": [
+      "A clear subject",
+      "The sender's signature",
+      "A formal impersonal tone ('I am directed to say...') and 'Yours faithfully'",
+      "A date"
+    ],
+    "ans": 2,
+    "exp": "D.O. letter personal aur first-person ('My dear...', 'I shall be grateful...', 'Yours sincerely') hota hai."
+  },
+  {
+    "id": 678,
+    "q": "What is an 'Office Note' (Inter-Office Memo)?",
+    "options": [
+      "A bank note",
+      "A newspaper ad",
+      "A brief written internal communication between sections or officers within the same organization",
+      "A public notification"
+    ],
+    "ans": 2,
+    "exp": "Idare ke andar mukhtalif sections ke darmiyan mukhtasar tehreeri rabte ke liye Office Note / Memo istemal hota hai."
+  },
+  {
+    "id": 679,
+    "q": "What is 'Fairing' a draft?",
+    "options": [
+      "Writing a rough outline",
+      "Preparing the final clean, error-free typed copy of an approved draft ready for signature",
+      "Making it fair and just",
+      "Filing it away"
+    ],
+    "ans": 1,
+    "exp": "Approved draft ko final letterhead par saaf type kar ke sign ke liye pesh karne ko Fairing kehte hain."
+  },
+  {
+    "id": 680,
+    "q": "What does 'Flag A, Flag B' mean in noting?",
+    "options": [
+      "Alphabetical reference slips attached to previous letters/rules in the file so the officer can flip directly to them",
+      "Security codes",
+      "Priority levels",
+      "National flags"
+    ],
+    "ans": 0,
+    "exp": "Note mein jis purane letter ya rule ka zikr ho us par Flag A, Flag B laga diya jata hai taake officer foran wahan pohanch sake."
+  },
+  {
+    "id": 681,
+    "q": "What is the 'Margin' on a Note Sheet used for?",
+    "options": [
+      "Drawing borders",
+      "Writing references (Page numbers, Flag A, PUC, Rule numbers) corresponding to the text of the note",
+      "Signing only",
+      "Leaving completely blank always"
+    ],
+    "ans": 1,
+    "exp": "Note sheet ke left margin mein hawala-jat (e.g., 'Flag-A', 'p. 12/c') likhe jate hain."
+  },
+  {
+    "id": 682,
+    "q": "In file referencing, what does 'p. 15/c' mean?",
+    "options": [
+      "Page 15 of the Correspondence side of the file",
+      "Page 15 of the Calendar",
+      "Copy 15",
+      "Paragraph 15 cancelled"
+    ],
+    "ans": 0,
+    "exp": "'p. 15/c' ka matlab Correspondence side ka safha 15 hai, jabke 'p. 4/n' ka matlab Note Sheet ka safha 4 hota hai."
+  },
+  {
+    "id": 683,
+    "q": "In file referencing, what does 'p. 4/n' mean?",
+    "options": [
+      "Page 4 not found",
+      "Page 4 new",
+      "Note 4 cancelled",
+      "Page 4 of the Note Sheet (Noting side) of the file"
+    ],
+    "ans": 3,
+    "exp": "'/n' Note Sheet ko aur '/c' Correspondence side ko zahir karta hai — yeh Secretariat noting ka standard code hai."
+  },
+  {
+    "id": 684,
+    "q": "What is a 'Drafting Checklist' used by a Senior Executive before submitting a DFA?",
+    "options": [
+      "Checking only font color",
+      "Checking paper weight",
+      "Counting total words",
+      "Verifying accuracy of facts, correct file/reference numbers, proper tone, enclosures, and correct addressee details"
+    ],
+    "ans": 3,
+    "exp": "DFA pesh karne se pehle facts, reference numbers, enclosures aur addressee ka naam/designation zaroor verify karna chahiye."
+  },
+  {
+    "id": 685,
+    "q": "What is 'Circulation of Important Orders' in an office?",
+    "options": [
+      "Routing a copy of a new policy/circular to all concerned staff and obtaining their dated initials as proof they have read it",
+      "Hiding orders in a drawer",
+      "Reading aloud once",
+      "Sending orders by post to home"
+    ],
+    "ans": 0,
+    "exp": "Naye circular par tamam staff ke dastakhat (initials) karwa kar circulation ki jati hai taake koi yeh na keh sake ke use pata nahi tha."
+  },
+  {
+    "id": 686,
+    "q": "In negotiation (important for Liaison Officers), what does 'BATNA' stand for?",
+    "options": [
+      "Best Alternative to a Negotiated Agreement (your fallback option if talks fail)",
+      "Basic Agreement Terms Now Approved",
+      "Budget Allocation To National Agencies",
+      "Best Action To Negotiate Agreements"
+    ],
+    "ans": 0,
+    "exp": "BATNA aap ka sab se behtar mutabadil (Plan B) hota hai agar samne wale ke sath muzakirat nakaam ho jayein."
+  },
+  {
+    "id": 687,
+    "q": "In negotiation, what does 'ZOPA' stand for?",
+    "options": [
+      "Zero Option Policy Area",
+      "Zonal Office Planning Authority",
+      "Zone of Public Administration",
+      "Zone of Possible Agreement (the overlap range where both sides can reach a mutually acceptable deal)"
+    ],
+    "ans": 3,
+    "exp": "ZOPA woh darmiyani had (overlap) hai jahan dono fareeqon ki shara'it mil sakti hain aur muahida mumkin hota hai."
+  },
+  {
+    "id": 688,
+    "q": "What is 'Integrative Negotiation' (Win-Win Negotiation)?",
+    "options": [
+      "Defeating the other party completely",
+      "Refusing to talk",
+      "Walking out angrily",
+      "A collaborative approach where both parties share interests to create mutual value and a long-term relationship"
+    ],
+    "ans": 3,
+    "exp": "Integrative negotiation mein dono fareeq ek doosre ke mafad ko samajh kar aisa hal nikalte hain jis se dono ka fayda ho."
+  },
+  {
+    "id": 689,
+    "q": "What is 'Distributive Negotiation' (Win-Lose)?",
+    "options": [
+      "Long-term partnership",
+      "Group brainstorming",
+      "A competitive negotiation over a fixed pie where one side's gain is directly the other side's loss",
+      "Sharing profits equally"
+    ],
+    "ans": 2,
+    "exp": "Distributive negotiation mein mehdood cheez (jaise sirf qeemat) par kheench-taan hoti hai jahan ek ka fayda doosre ka nuqsan hota hai."
+  },
+  {
+    "id": 690,
+    "q": "What is the FIRST rule of professional 'Telephone Etiquette' in an executive or liaison office?",
+    "options": [
+      "Say only 'Hello?' loudly",
+      "Answer promptly (within 3 rings), greet politely, state your organization/office name, and speak clearly",
+      "Put the caller on hold immediately without asking",
+      "Let it ring 15 times"
+    ],
+    "ans": 1,
+    "exp": "3 ghantiyon ke andar call uthana, salam/greeting ke sath idare ka naam batana aur narmi se baat karna telephone etiquette hai."
+  },
+  {
+    "id": 691,
+    "q": "Before placing an official caller 'On Hold', what should you ALWAYS do?",
+    "options": [
+      "Hang up and call back tomorrow",
+      "Politely ask the caller's permission ('May I put you on hold for a moment?') and wait for their response",
+      "Play loud music",
+      "Press hold silently"
+    ],
+    "ans": 1,
+    "exp": "Caller ko hold par dalne se pehle ijazat lena aur zyada der na lagana buniyadi professional etiquette hai."
+  },
+  {
+    "id": 692,
+    "q": "When taking a telephone message for an absent officer (e.g., Registrar or Campus Director), what details MUST you note down?",
+    "options": [
+      "Only the time",
+      "Only 'someone called'",
+      "Caller's full name, organization, phone number, date/time of call, brief message, and whether a return call is needed",
+      "Only the caller's first name"
+    ],
+    "ans": 2,
+    "exp": "Mukammal phone message mein naam, idara, number, waqt aur paigham ka khulasa lazmi likhna chahiye."
+  },
+  {
+    "id": 693,
+    "q": "What is the '10-20-30
