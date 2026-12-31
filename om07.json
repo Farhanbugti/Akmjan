@@ -1,0 +1,480 @@
+[
+  {
+    "id": 801,
+    "q": "What does 'Good Governance' primarily emphasize in public institutions like universities?",
+    "options": [
+      "Maximizing paperwork",
+      "Transparency, accountability, rule of law, responsiveness, and participatory decision-making",
+      "Eliminating all rules",
+      "Secrecy and personal control"
+    ],
+    "ans": 1,
+    "exp": "Good Governance ke buniyadi sutoon shafafiyat (transparency), jawab-dehi (accountability), qanoon ki hukmarani aur barwaqt khidmat hain."
+  },
+  {
+    "id": 802,
+    "q": "What is 'Delegated Legislation' (Subordinate Legislation)?",
+    "options": [
+      "Rules, regulations, and by-laws framed by executive authorities or universities under powers granted by an Act of Parliament/Assembly",
+      "Laws made by foreign countries",
+      "Verbal orders of a clerk",
+      "Newspaper editorials"
+    ],
+    "ans": 0,
+    "exp": "Assembly buniyadi Act banati hai aur uske tehat tafseeli rules/statutes banane ka ikhtiyar executive ya university bodies ko deti hai — ise Delegated Legislation kehte hain."
+  },
+  {
+    "id": 803,
+    "q": "What is 'Administrative Discretion'?",
+    "options": [
+      "Random decision-making",
+      "The legally bounded freedom given to a public officer to choose among reasonable lawful courses of action based on circumstances",
+      "Ignoring all laws completely",
+      "Personal favoritism"
+    ],
+    "ans": 1,
+    "exp": "Administrative Discretion qanoon ke dairay mein reh kar halat ke mutabiq munasib faisla karne ka ikhtiyar hai — yeh manmani nahi hoti."
+  },
+  {
+    "id": 804,
+    "q": "What is a 'Citizen's Charter' (or Student Service Charter) displayed in a public office?",
+    "options": [
+      "A public declaration stating the exact services offered, required documents, turnaround timelines, and grievance channels",
+      "A building map only",
+      "A list of staff salaries",
+      "A confidential file"
+    ],
+    "ans": 0,
+    "exp": "Citizen's/Service Charter awam aur talaba ko batata hai ke har kaam (jaise transcript ya NOC) kitne din mein aur kis tareeqay se hoga."
+  },
+  {
+    "id": 805,
+    "q": "What is a 'One-Window Operation' (Single-Window Facility) in university administration?",
+    "options": [
+      "Online exams only",
+      "An office with only one glass window",
+      "A centralized service counter where students/visitors can submit applications, pay fees, and receive documents without running between multiple rooms",
+      "Closing all other departments"
+    ],
+    "ans": 2,
+    "exp": "One-Window Operation se talaba aur awam ko mukhtalif kamron ke chakkar nahi lagane parte; tamam buniyadi sahuliyat ek hi counter par mil jati hain."
+  },
+  {
+    "id": 806,
+    "q": "What is the difference between 'Deconcentration' and 'Devolution' in public administration?",
+    "options": [
+      "Deconcentration shifts administrative workload to regional field offices under central control; Devolution transfers real legal/political authority to autonomous local/provincial bodies",
+      "Both mean shutting down offices",
+      "There is no difference",
+      "Devolution is only for banks"
+    ],
+    "ans": 0,
+    "exp": "Deconcentration mein markaz apne sub-offices kholta hai; Devolution mein ikhtiyarat qanooni tor par neeche muntakil ho jate hain (jaise 18th Amendment)."
+  },
+  {
+    "id": 807,
+    "q": "What is a 'Statutory Body'?",
+    "options": [
+      "A temporary student club",
+      "An organization or committee formally created and empowered by a specific Act of Parliament or Provincial Assembly",
+      "An informal WhatsApp group",
+      "A private business"
+    ],
+    "ans": 1,
+    "exp": "Jo idara ya body qanooni Act ke tehat qaim ho (jaise HEC, Syndicate, Senate, PPRA) use Statutory Body kehte hain."
+  },
+  {
+    "id": 808,
+    "q": "What is a 'Public-Private Partnership (PPP)' in higher education or infrastructure?",
+    "options": [
+      "Hiring private security only",
+      "A formal long-term collaboration between a public institution and private sector partners to finance, build, or operate facilities/services",
+      "Selling a public university completely",
+      "Banning private colleges"
+    ],
+    "ans": 1,
+    "exp": "PPP ke tehat sarkari idara aur private sector mil kar hostels, IT labs ya transport jaisi sahuliyat tayyar aur operate karte hain."
+  },
+  {
+    "id": 809,
+    "q": "What does 'Rule of Law' mean in public administration?",
+    "options": [
+      "Senior officers are above the law",
+      "Every official action and decision must be strictly authorized by law, and rules apply equally to everyone without arbitrariness",
+      "Rules change daily by mood",
+      "Only judges follow laws"
+    ],
+    "ans": 1,
+    "exp": "Rule of Law ka matlab hai ke koi shakhs qanoon se balatar nahi aur har sarkari faisla qanoon ke mutabiq hona chahiye."
+  },
+  {
+    "id": 810,
+    "q": "What is 'Checks and Balances' in organizational governance?",
+    "options": [
+      "Balancing office chairs",
+      "Counting bank cheques",
+      "Dividing powers across different offices/committees so no single individual has unchecked authority and errors/abuse are prevented",
+      "Hiring extra clerks"
+    ],
+    "ans": 2,
+    "exp": "Checks and Balances (jaise F&PC, Syndicate aur Audit ka alag hona) yakini banata hai ke koi ek shakhs ikhtiyarat ka ghalat istemal na kar sake."
+  },
+  {
+    "id": 811,
+    "q": "What is 'Right of Appeal' in administrative and disciplinary law?",
+    "options": [
+      "Asking for a salary raise",
+      "The formal legal right of an aggrieved employee or student to challenge an adverse decision before a higher appellate authority",
+      "Ignoring an order",
+      "Writing to a newspaper"
+    ],
+    "ans": 1,
+    "exp": "Agar kisi mulazim ya student ko saza ya faisle par aitraz ho to use aala authority (Appellate Authority) ke samne appeal ka qanooni haq hota hai."
+  },
+  {
+    "id": 812,
+    "q": "What is 'Principles of Natural Justice' in administrative inquiries?",
+    "options": [
+      "Strict punishment without hearing",
+      "Forestry rules",
+      "Two core fairness rules: (1) Hear the other side (Audi Alteram Partem) and (2) No bias / no one judges their own case (Nemo Judex in Causa Sua)",
+      "Environmental protection laws"
+    ],
+    "ans": 2,
+    "exp": "Natural Justice ke do buniyadi usool hain: doosre fareeq ko sunna aur faisla karne wale ka ghair-janibdar (unbiased) hona."
+  },
+  {
+    "id": 813,
+    "q": "What is a 'Speaking Order' (Reasoned Order) in public administration?",
+    "options": [
+      "A formal written decision that clearly states the facts, applicable rules, and logical reasons behind the decision",
+      "An order given verbally on a mic",
+      "A noisy meeting",
+      "An unsigned memo"
+    ],
+    "ans": 0,
+    "exp": "Speaking Order mein sirf 'Rejected' nahi likha jata balkay wajuhat aur rules ka hawala diya jata hai taake appeal ya adalat mein faisla wazeh rahe."
+  },
+  {
+    "id": 814,
+    "q": "What is 'Judicial Review' of administrative actions?",
+    "options": [
+      "Auditing petty cash",
+      "Reviewing office furniture",
+      "The power of superior courts (High Court/Supreme Court) to examine whether an administrative body's decision was lawful, fair, and within its authority",
+      "Judges marking university exams"
+    ],
+    "ans": 2,
+    "exp": "Agar koi sarkari idara ghair-qanooni ya mala fide faisla kare to High Court Judicial Review ke zariye uska jaiza le sakti hai."
+  },
+  {
+    "id": 815,
+    "q": "What is 'Autonomous Body' (like a Public Sector University in Pakistan)?",
+    "options": [
+      "A completely private business",
+      "A public institution created by law with independent governance (Senate/Syndicate) and self-management while receiving public grants and oversight",
+      "A temporary NGO",
+      "A military unit"
+    ],
+    "ans": 1,
+    "exp": "Sarkari universities Autonomous Bodies hoti hain jin ka apna Act, Syndicate aur budget hota hai, jabke policy aur funding HEC/hakoomat se juri hoti hai."
+  },
+  {
+    "id": 816,
+    "q": "What is 'E-Governance'?",
+    "options": [
+      "Sending paper letters only",
+      "Eliminating all employees",
+      "Using Information and Communication Technology (ICT) to deliver government/university services faster, transparently, and efficiently",
+      "Hiring only electrical engineers"
+    ],
+    "ans": 2,
+    "exp": "Online admissions, E-Office, E-PADS aur digital fee portals E-Governance ki amli misalein hain."
+  },
+  {
+    "id": 817,
+    "q": "What is 'Bureaucratic Inertia'?",
+    "options": [
+      "Hiring young staff",
+      "Fast decision-making",
+      "The tendency of large administrative organizations to resist change and keep following outdated routines even when better methods exist",
+      "Digital transformation"
+    ],
+    "ans": 2,
+    "exp": "Bare idaron mein purane tareeqon par arhay rehna aur nayi behtari ko sust kar dena Bureaucratic Inertia kehlata hai."
+  },
+  {
+    "id": 818,
+    "q": "What is 'Subsidiarity' in organizational governance?",
+    "options": [
+      "Sending every minor letter to the Chancellor",
+      "Giving subsidies to everyone",
+      "The principle that decisions should be taken at the lowest competent administrative level closest to the issue rather than escalating everything to the top",
+      "Reducing staff"
+    ],
+    "ans": 2,
+    "exp": "Subsidiarity usool kehta hai ke jo faisla campus ya department ki satah par ho sakta hai use upar bhej kar der nahi karni chahiye."
+  },
+  {
+    "id": 819,
+    "q": "What is 'Institutional Memory'?",
+    "options": [
+      "Memorizing phone numbers",
+      "Computer RAM size",
+      "A student's memory",
+      "The collective knowledge, documented history, precedents, and lessons learned preserved in an organization's records and staff"
+    ],
+    "ans": 3,
+    "exp": "Sahi filing, Guard Files aur minutes ke zariye idare ka tajurba aur tareekh mehfooz rehti hai — ise Institutional Memory kehte hain."
+  },
+  {
+    "id": 820,
+    "q": "What is 'Compliance' in university and public office administration?",
+    "options": [
+      "Complaining about work",
+      "Working slowly",
+      "Ignoring circulars",
+      "Ensuring that all institutional operations, hiring, procurement, and exams strictly follow applicable laws, HEC policies, and PPRA/financial rules"
+    ],
+    "ans": 3,
+    "exp": "Compliance ka matlab tamam qawaneen, HEC guidelines aur PPRA rules par mukammal amal-daramad yakini banana hai."
+  },
+  {
+    "id": 821,
+    "q": "What is 'Regulatory Capture'?",
+    "options": [
+      "A governance failure where a regulatory body ends up serving the special interests of the entities it is supposed to regulate rather than the public interest",
+      "Arresting a criminal",
+      "Passing a new regulation",
+      "Conducting an audit"
+    ],
+    "ans": 0,
+    "exp": "Jab nigran idara awami mafad ke bajaye unhi logon ke dabao mein aa kar kaam kare jin par nazar rakhni thi, use Regulatory Capture kehte hain."
+  },
+  {
+    "id": 822,
+    "q": "What is 'Fiscal Transparency'?",
+    "options": [
+      "Hiding accounts",
+      "Openly publishing budgets, expenditures, procurement awards, and audit reports so the public can see how public funds are spent",
+      "Paying in cash only",
+      "Using clear plastic folders"
+    ],
+    "ans": 1,
+    "exp": "Budget, tenders aur kharch ki tafseelat ko shafaf aur qabil-e-audit rakhna Fiscal Transparency kehlata hai."
+  },
+  {
+    "id": 823,
+    "q": "What is 'Stakeholder Consultation'?",
+    "options": [
+      "Seeking feedback and input from affected groups (faculty, students, parents, community) before finalizing major policies",
+      "Cancelling meetings",
+      "Making secret rules overnight",
+      "Hiring consultants only"
+    ],
+    "ans": 0,
+    "exp": "Kisi bari policy se pehle mutasira tabqon (stakeholders) se mashwara lene se policy behtar banti hai aur mukhalifat kam hoti hai."
+  },
+  {
+    "id": 824,
+    "q": "What is 'Administrative Efficiency' vs 'Administrative Effectiveness'?",
+    "options": [
+      "There is no difference",
+      "Both mean working slowly",
+      "Effectiveness ignores goals",
+      "Efficiency means doing things right (minimal waste of time/cost); Effectiveness means doing the right things (achieving the actual goal)"
+    ],
+    "ans": 3,
+    "exp": "Peter Drucker ka mashhoor farq: Efficiency = kam wasail mein sahi tareeqay se kaam karna; Effectiveness = asal maqsad hasil karna."
+  },
+  {
+    "id": 825,
+    "q": "What is 'Capacity Building' in public institutions?",
+    "options": [
+      "Buying more chairs",
+      "Increasing class size only",
+      "Strengthening an organization's human skills, systems, technology, and processes so it can perform its mandate better",
+      "Constructing taller walls"
+    ],
+    "ans": 2,
+    "exp": "Staff ki training, naye software aur behtar systems ke zariye idare ki salahiyat barhana Capacity Building kehlata hai."
+  },
+  {
+    "id": 826,
+    "q": "What is 'Strategic Plan' (e.g., a 5-Year University Strategic Plan)?",
+    "options": [
+      "A weekly duty roster",
+      "A one-day event schedule",
+      "A daily to-do list",
+      "A long-term roadmap defining an institution's vision, mission, core goals, and measurable action plans for the next 3–5+ years"
+    ],
+    "ans": 3,
+    "exp": "Strategic Plan idare ka 3 se 5 saal ka taweel-muddati mansooba hota hai jo uske vision aur taraqqi ki simt tay karta hai."
+  },
+  {
+    "id": 827,
+    "q": "What is the difference between a 'Vision Statement' and a 'Mission Statement'?",
+    "options": [
+      "Vision describes the long-term future aspiration ('where we want to be'); Mission describes the core current purpose ('why we exist and what we do')",
+      "There is no difference",
+      "Vision is a budget",
+      "Mission is only for charities"
+    ],
+    "ans": 0,
+    "exp": "Vision mustaqbil ka khwab aur manzil batata hai; Mission batata hai ke idara aaj kya kaam aur kis ke liye kar raha hai."
+  },
+  {
+    "id": 828,
+    "q": "What is 'Operational Planning'?",
+    "options": [
+      "50-year national planning",
+      "Closing an office",
+      "Short-term, detailed day-to-day or annual planning by departments/sections to execute strategic goals",
+      "Medical surgery"
+    ],
+    "ans": 2,
+    "exp": "Strategic plan ko rozmarrah aur salana amli kaamon mein tabdeel karna Operational Planning kehlata hai."
+  },
+  {
+    "id": 829,
+    "q": "What is 'Policy Implementation Gap'?",
+    "options": [
+      "A holiday break",
+      "A blank page in a file",
+      "A gap between two chairs",
+      "The difference between what a written policy intends to achieve and what actually happens on the ground due to poor execution or lack of resources"
+    ],
+    "ans": 3,
+    "exp": "Kaghaz par achi policy likhne aur zameen par uspe sahi amal karwane ke darmiyan jo farq reh jaye use Implementation Gap kehte hain."
+  },
+  {
+    "id": 830,
+    "q": "What is 'Redressal of Grievances'?",
+    "options": [
+      "Ignoring complaints",
+      "Charging a fee to complain",
+      "Investigating and fairly resolving formal complaints submitted by students, staff, or citizens",
+      "Filing complaints in the trash"
+    ],
+    "ans": 2,
+    "exp": "Shikayat ka jaiza le kar uska munasib aur barwaqt azala (hal) karna Redressal of Grievances kehlata hai."
+  },
+  {
+    "id": 831,
+    "q": "What is 'Inter-Agency Coordination'?",
+    "options": [
+      "Competing with other offices",
+      "Merging all ministries",
+      "Structured collaboration between a university and external public agencies (HEC, District Admin, Police, Health, Utilities) for smooth operations",
+      "Working in isolation"
+    ],
+    "ans": 2,
+    "exp": "District administration, HEC, police aur utility idaron ke sath rabta aur ta'awun Inter-Agency Coordination hai — jo Liaison Officer ka markazi kaam hai."
+  },
+  {
+    "id": 832,
+    "q": "What is 'Institutional Autonomy' balanced by?",
+    "options": [
+      "Public accountability, financial audit, and adherence to national higher education quality standards",
+      "Secret budgets",
+      "No reporting",
+      "Zero oversight"
+    ],
+    "ans": 0,
+    "exp": "Universities ko khud-mukhtari (autonomy) milti hai, lekin uske sath audit aur HEC standards ki jawab-dehi (accountability) bhi lazmi hoti hai."
+  },
+  {
+    "id": 833,
+    "q": "What is 'Evidence-Based Decision Making'?",
+    "options": [
+      "Following rumors",
+      "Making administrative and policy choices grounded in verified data, metrics, and objective analysis",
+      "Copying another office blindly",
+      "Guessing by intuition alone"
+    ],
+    "ans": 1,
+    "exp": "Andazon ya afwahon ke bajaye verified data aur haqaiq ki buniyad par faisla karna Evidence-Based Decision Making hai."
+  },
+  {
+    "id": 834,
+    "q": "What is 'Standardization' in multi-campus universities (like MCKRU Main Campus Sibi and Sub-Campus Sui)?",
+    "options": [
+      "Ensuring uniform academic standards, fee policies, forms, and administrative SOPs across all campuses",
+      "Closing sub-campuses",
+      "Using different degrees",
+      "Letting each campus invent different rules"
+    ],
+    "ans": 0,
+    "exp": "Standardization yakini banati hai ke Main Campus aur Sub-Campus dono mein ek hi meyar, rules aur SOPs chalen."
+  },
+  {
+    "id": 835,
+    "q": "What is 'Public Trust' in an educational institution primarily built upon?",
+    "options": [
+      "Strict silence",
+      "Consistent fairness in admissions/hiring, academic quality, transparent finances, and courteous public dealing",
+      "Expensive advertisements alone",
+      "High fees"
+    ],
+    "ans": 1,
+    "exp": "Awami aitemad (Public Trust) shafaf dakhon, merit par bhartiyon, taleemi meyar aur achay rawaiye se banta hai."
+  },
+  {
+    "id": 836,
+    "q": "In basic accounting, what is the fundamental Accounting Equation?",
+    "options": [
+      "Cash = Profit - Tax",
+      "Assets + Liabilities = Revenue",
+      "Assets = Liabilities + Equity (Capital)",
+      "Income = Expenses + Assets"
+    ],
+    "ans": 2,
+    "exp": "Accounting ki buniyadi equation hai: Assets = Liabilities + Owner's Equity (Capital)."
+  },
+  {
+    "id": 837,
+    "q": "Which financial statement shows an organization's financial position (Assets, Liabilities, and Equity) at a specific point in time?",
+    "options": [
+      "Balance Sheet (Statement of Financial Position)",
+      "Payroll Sheet",
+      "Cash Book",
+      "Income Statement"
+    ],
+    "ans": 0,
+    "exp": "Balance Sheet kisi khaas tareekh (jaise 30 June) ko idare ke asason (Assets) aur qarz/zimmedariyon (Liabilities) ki tasveer dikhati hai."
+  },
+  {
+    "id": 838,
+    "q": "Which financial statement summarizes revenues/grants and expenditures over a specific accounting period (e.g., 1 year)?",
+    "options": [
+      "File Register",
+      "Balance Sheet",
+      "Income & Expenditure Statement (Profit & Loss Statement)",
+      "Stock Register"
+    ],
+    "ans": 2,
+    "exp": "Income & Expenditure Statement batata hai ke poore saal mein kitni aamdani/grants aayin aur kitna kharch hua."
+  },
+  {
+    "id": 839,
+    "q": "In accounting, what is 'Double-Entry Bookkeeping'?",
+    "options": [
+      "Paying twice",
+      "Charging double fees",
+      "A system where every financial transaction affects at least two accounts — one Debit and an equal Credit",
+      "Writing every entry twice in two notebooks by mistake"
+    ],
+    "ans": 2,
+    "exp": "Double-Entry system mein har transaction ka ek Debit aur uske barabar ek Credit hota hai, jis se hisab hamesha barabar (balanced) rehta hai."
+  },
+  {
+    "id": 840,
+    "q": "What is a 'Trial Balance'?",
+    "options": [
+      "A court hearing",
+      "A summary list of all ledger account balances (Debits and Credits) prepared to check mathematical accuracy of bookkeeping",
+      "A petty cash slip",
+      "A bank loan"
+    ],
+    "ans": 1,
+    "exp"
