@@ -1,0 +1,611 @@
+[
+  {
+    "id": 51,
+    "q": "When a main file is temporarily unavailable and urgent action is needed, what is opened?",
+    "options": [
+      "Closed File",
+      "Part File",
+      "Dead File",
+      "Guard File"
+    ],
+    "ans": 1,
+    "exp": "Jab asal file kahin gayi ho aur fori kaam zaroori ho to 'Part File' kholi jati hai, jo baad mein main file mein merge ho jati hai."
+  },
+  {
+    "id": 52,
+    "q": "What is a 'Running Summary of Facts' in a lengthy office file?",
+    "options": [
+      "An attendance sheet",
+      "A dispatch receipt",
+      "A list of staff salaries",
+      "A brief chronological summary of key facts and decisions kept up to date"
+    ],
+    "ans": 3,
+    "exp": "Lambi file mein officer ka waqt bachane ke liye ahem waqiat aur faislon ka mukhtasar khulasa 'Running Summary' kehlata hai."
+  },
+  {
+    "id": 53,
+    "q": "In official correspondence, 'D.O.' stands for:",
+    "options": [
+      "Demi-Official",
+      "Draft Order",
+      "Direct Office",
+      "Departmental Order"
+    ],
+    "ans": 0,
+    "exp": "D.O. ka matlab Demi-Official letter hai jo personal attention ke liye likha jata hai."
+  },
+  {
+    "id": 54,
+    "q": "Which of the following is used to communicate a government policy decision of public importance?",
+    "options": [
+      "Reminder",
+      "U.O. Note",
+      "Resolution",
+      "Challan"
+    ],
+    "ans": 2,
+    "exp": "Ahem government policy decisions ya committees ke qiyam ko 'Resolution' ke zariye announce kiya jata hai."
+  },
+  {
+    "id": 55,
+    "q": "Who normally signs an Office Memorandum (O.M.)?",
+    "options": [
+      "An authorized officer with name and designation",
+      "Any junior clerk",
+      "The dispatch rider",
+      "Only the President"
+    ],
+    "ans": 0,
+    "exp": "O.M. par authorized officer apne naam aur designation ke sath sign karta hai."
+  },
+  {
+    "id": 56,
+    "q": "What does 'A.N.' or 'F.N.' denote in a Charge Assumption/Relinquishment report?",
+    "options": [
+      "Afternoon / Forenoon",
+      "Audit Note / File Note",
+      "Action Needed / File Number",
+      "Annual Notice / Final Notice"
+    ],
+    "ans": 0,
+    "exp": "Joining ya charge chorne ke waqt F.N. (Forenoon - subah) aur A.N. (Afternoon - dopehar ke baad) likha jata hai."
+  },
+  {
+    "id": 57,
+    "q": "What is 'Fair Copying' in office procedure?",
+    "options": [
+      "Writing rough notes",
+      "Typing the final approved draft cleanly for signature and issue",
+      "Photocopying a book",
+      "Filing old letters"
+    ],
+    "ans": 1,
+    "exp": "Approve shuda draft ko saaf-suthra type kar ke sign aur issue ke liye tayyar karna Fair Copying kehlata hai."
+  },
+  {
+    "id": 58,
+    "q": "What does 'O.I.G.S.' printed on government envelopes stand for?",
+    "options": [
+      "On India/Islamabad Government Service",
+      "Office Inspection General Section",
+      "Official Internal Government System",
+      "On Government Service (Official In Government Service)"
+    ],
+    "ans": 3,
+    "exp": "Government dak ke lifafon par 'On Government Service' (ya purane format mein O.I.G.S. / O.P.G.S.) likha hota hai."
+  },
+  {
+    "id": 59,
+    "q": "In Pakistan's federal/provincial offices, 'O.P.G.S.' on an envelope stands for:",
+    "options": [
+      "Office Post General System",
+      "Official Paper Guard Sheet",
+      "On Pakistan Government Service",
+      "Order Passed by Government Secretary"
+    ],
+    "ans": 2,
+    "exp": "O.P.G.S. ka matlab 'On Pakistan Government Service' hai jo sarkari lifafon par chhapa hota hai."
+  },
+  {
+    "id": 60,
+    "q": "A 'Peon Book' (Dak Book) is used for:",
+    "options": [
+      "Storing office keys",
+      "Writing meeting minutes",
+      "Recording peon's salary",
+      "Obtaining signatures/acknowledgment for hand-delivered local letters"
+    ],
+    "ans": 3,
+    "exp": "Jo letters qareebi offices mein hath se (by hand) bheje jate hain unki receiving Peon Book mein li jati hai."
+  },
+  {
+    "id": 61,
+    "q": "What is the purpose of a 'File Movement Register'?",
+    "options": [
+      "To log electricity bills",
+      "To track which officer or section currently holds a specific file",
+      "To list university students",
+      "To record employee transfers"
+    ],
+    "ans": 1,
+    "exp": "Kaun si file is waqt kis officer ya section ke paas hai, iska record File Movement Register mein rakha jata hai."
+  },
+  {
+    "id": 62,
+    "q": "In official correspondence, 'U.O.' stands for:",
+    "options": [
+      "Under Observation",
+      "University Office",
+      "Unofficial (Note)",
+      "Urgent Order"
+    ],
+    "ans": 2,
+    "exp": "U.O. Note (Unofficial Note) do departments ke darmiyan file bhejne ya mashwara lene ke liye hota hai."
+  },
+  {
+    "id": 63,
+    "q": "When a letter is marked 'Confidential', who is authorized to open it?",
+    "options": [
+      "The dispatch clerk",
+      "Only the officer to whom it is addressed (by name or designation)",
+      "Any clerk in the diary section",
+      "The office peon"
+    ],
+    "ans": 1,
+    "exp": "Confidential dak sirf wahi officer khol sakta hai jis ke naam ya uhday par woh bheji gayi ho."
+  },
+  {
+    "id": 64,
+    "q": "What is a 'Corrigendum' in official notices?",
+    "options": [
+      "A financial audit",
+      "A leave application",
+      "A formal correction of an error in an earlier published notice or order",
+      "A new recruitment ad"
+    ],
+    "ans": 2,
+    "exp": "Pehle se jari shuda notification ya ad mein kisi ghalti (jaise date ya spelling) ko durust karne ke liye Corrigendum jari hota hai."
+  },
+  {
+    "id": 65,
+    "q": "What is an 'Addendum' to an official order or tender?",
+    "options": [
+      "Cancellation of the order",
+      "Additional information or clauses added to an already issued document",
+      "A confidential report",
+      "A reminder letter"
+    ],
+    "ans": 1,
+    "exp": "Kisi pehle se jari document mein nayi maloomat ya shart shamil karne ko Addendum kehte hain."
+  },
+  {
+    "id": 66,
+    "q": "In official file numbering, why is a unique File Number assigned to every file?",
+    "options": [
+      "To hide the file title",
+      "For decoration",
+      "To count total paper sheets",
+      "For easy identification, referencing, and quick retrieval"
+    ],
+    "ans": 3,
+    "exp": "File number se letter ka reference dena aur purani file ko foran dhoondna asaan hota hai."
+  },
+  {
+    "id": 67,
+    "q": "Which of the following is the correct way to paginate a Note Sheet?",
+    "options": [
+      "Consecutively in ink at the top corner of each page",
+      "Note sheets are never numbered",
+      "Only on the last page",
+      "Bottom center in pencil"
+    ],
+    "ans": 0,
+    "exp": "Note sheet aur correspondence dono ke pages ko ink se tarteeb-war number diya jata hai taake koi safha gum na ho."
+  },
+  {
+    "id": 68,
+    "q": "What does 'S/d' or 'Sd/-' on a typed copy of an official order mean?",
+    "options": [
+      "Signed (indicating the original copy was signed by the officer)",
+      "Secret document",
+      "Send direct",
+      "Section diary"
+    ],
+    "ans": 0,
+    "exp": "Sd/- ka matlab 'Signed' hai — yani asal copy par officer ke dastakhat maujood hain."
+  },
+  {
+    "id": 69,
+    "q": "In an official letter, 'Ref:' is used to mention:",
+    "options": [
+      "The office timing",
+      "The writer's qualification",
+      "Previous letter number and date related to the same subject",
+      "The sender's home address"
+    ],
+    "ans": 2,
+    "exp": "Ref: (Reference) mein pichle letter ka number aur tareekh likhi jati hai taake silsila jura rahe."
+  },
+  {
+    "id": 70,
+    "q": "What is a 'Show Cause Notice'?",
+    "options": [
+      "An invitation to a seminar",
+      "A formal notice asking an employee to explain why disciplinary action should not be taken",
+      "A salary slip",
+      "A promotion letter"
+    ],
+    "ans": 1,
+    "exp": "Kisi ghalti ya bad-intizami par mulazim se safai mangne ke liye Show Cause Notice jari kiya jata hai."
+  },
+  {
+    "id": 71,
+    "q": "What does 'K.W.' stand for in Secretariat filing?",
+    "options": [
+      "Key Word",
+      "Known Writer",
+      "Knowledge Work",
+      "Keep With (papers kept with a file for reference without making them part of main correspondence)"
+    ],
+    "ans": 3,
+    "exp": "K.W. (Keep With) un izafi papers par likhte hain jo file ke sath reference ke liye rakhe jayein."
+  },
+  {
+    "id": 72,
+    "q": "If an urgent file is needed by a senior officer immediately, what slip is attached?",
+    "options": [
+      "Routine slip",
+      "Weeding slip",
+      "Closed slip",
+      "Immediate / Priority slip"
+    ],
+    "ans": 3,
+    "exp": "Fori action wali file par red/colored 'Immediate' ya 'Most Immediate' slip lagayi jati hai."
+  },
+  {
+    "id": 73,
+    "q": "In official correspondence, 'N.B.' stands for:",
+    "options": [
+      "Nota Bene (Note Well / Pay special attention)",
+      "Next Batch",
+      "New Branch",
+      "No Business"
+    ],
+    "ans": 0,
+    "exp": "Latin phrase 'Nota Bene' (N.B.) ka matlab hai is khas baat par zaroor tawajjo dein."
+  },
+  {
+    "id": 74,
+    "q": "When replying to an official letter, which reference number should always be quoted?",
+    "options": [
+      "Only the year",
+      "None",
+      "Only your own office phone number",
+      "Both your file number and the sender's letter number & date"
+    ],
+    "ans": 3,
+    "exp": "Jawab mein hamesha bhejne wale ka letter number aur date quote ki jati hai taake woh apni file nikal sake."
+  },
+  {
+    "id": 75,
+    "q": "What is 'Docketing' a receipt?",
+    "options": [
+      "Sending a parcel by ship",
+      "Tearing a letter",
+      "Making an entry of the receipt in the diary and stamping it with diary number & date",
+      "Signing a cheque"
+    ],
+    "ans": 2,
+    "exp": "Aane wale letter par receipt stamp laga kar diary number aur tareekh darj karna Docketing kehlata hai."
+  },
+  {
+    "id": 76,
+    "q": "Which of the following should be avoided while writing an official note?",
+    "options": [
+      "Personal criticism or emotional language",
+      "Referencing previous pages",
+      "Quoting relevant rules",
+      "Giving clear options for decision"
+    ],
+    "ans": 0,
+    "exp": "Official noting hamesha professional aur objective hoti hai; zaati tanqeed ya jazbati alfaaz se parhez kiya jata hai."
+  },
+  {
+    "id": 77,
+    "q": "What is a 'Standardized Form Letter' used for?",
+    "options": [
+      "Budget speeches",
+      "Writing university statutes",
+      "Routine, repetitive replies like acknowledgments or call letters",
+      "Secret diplomatic talks"
+    ],
+    "ans": 2,
+    "exp": "Rozmarrah ke ek jaise letters (jaise interview call letter ya acknowledgment) ke liye Form Letters istemal hote hain."
+  },
+  {
+    "id": 78,
+    "q": "What does 'P.T.O.' at the bottom right of a document mean?",
+    "options": [
+      "Please Turn Over",
+      "Post To Office",
+      "Pass To Officer",
+      "Pending Technical Order"
+    ],
+    "ans": 0,
+    "exp": "P.T.O. ka matlab 'Please Turn Over' hai, yani agle safhay par mazeed tehreer hai."
+  },
+  {
+    "id": 79,
+    "q": "A 'Circular' differs from a 'Notification' mainly because:",
+    "options": [
+      "Notification has no date",
+      "Notification is statutory and published in the Gazette, whereas Circular gives general instructions",
+      "Circular is never typed",
+      "Circular is only for one person"
+    ],
+    "ans": 1,
+    "exp": "Notification qanooni haisiyat rakhta hai aur Gazette mein chapta hai, jabke Circular aam hidayat ke liye hota hai."
+  },
+  {
+    "id": 80,
+    "q": "What is the purpose of an 'Acknowledgment' letter?",
+    "options": [
+      "To reject an application",
+      "To confirm safe receipt of a document or application",
+      "To issue a penalty",
+      "To close an office"
+    ],
+    "ans": 1,
+    "exp": "Acknowledgment letter bhejne wale ko ittila deta hai ke unka letter ya darkhwast mosool ho chuki hai."
+  },
+  {
+    "id": 81,
+    "q": "The systematic arrangement and preservation of office records for quick retrieval is called:",
+    "options": [
+      "Drafting",
+      "Dispatching",
+      "Auditing",
+      "Filing"
+    ],
+    "ans": 3,
+    "exp": "Records ko tarteeb se rakhna taake zaroorat par foran mil sakein Filing kehlata hai."
+  },
+  {
+    "id": 82,
+    "q": "Which filing method stores files standing upright one behind another in drawer cabinets?",
+    "options": [
+      "Horizontal filing",
+      "Spike filing",
+      "Flat filing",
+      "Vertical filing"
+    ],
+    "ans": 3,
+    "exp": "Vertical filing mein files drawers ke andar khari (upright) rakhi jati hain; yeh modern offices mein sab se aam hai."
+  },
+  {
+    "id": 83,
+    "q": "In which filing method are papers placed flat one on top of another?",
+    "options": [
+      "Vertical filing",
+      "Horizontal (Flat) filing",
+      "Suspension filing",
+      "Lateral filing"
+    ],
+    "ans": 1,
+    "exp": "Horizontal ya Flat filing mein kagazat ek doosre ke upar seedhe (flat) rakhe jate hain."
+  },
+  {
+    "id": 84,
+    "q": "Which classification of filing arranges files according to A-Z order of names?",
+    "options": [
+      "Alphabetical",
+      "Chronological",
+      "Numerical",
+      "Geographical"
+    ],
+    "ans": 0,
+    "exp": "Alphabetical filing mein files ko A se Z tak naamon ki tarteeb se rakha jata hai (dictionary ki tarah)."
+  },
+  {
+    "id": 85,
+    "q": "Arranging files strictly according to dates (year, month, day) is called:",
+    "options": [
+      "Chronological filing",
+      "Geographical filing",
+      "Subject filing",
+      "Alpha-numeric filing"
+    ],
+    "ans": 0,
+    "exp": "Tareekh (date) ke hisab se records rakhna Chronological filing kehlata hai."
+  },
+  {
+    "id": 86,
+    "q": "Which filing method is best for an organization with branches across different cities and provinces?",
+    "options": [
+      "Geographical filing",
+      "Color-coded only",
+      "Random filing",
+      "Chronological"
+    ],
+    "ans": 0,
+    "exp": "Shehron, zilon ya soobon ke hisab se files rakhna Geographical filing kehlata hai."
+  },
+  {
+    "id": 87,
+    "q": "In Numerical Filing, what is essential to locate a file quickly?",
+    "options": [
+      "A peon book",
+      "A separate Alphabetical Index",
+      "A calculator",
+      "A stamp pad"
+    ],
+    "ans": 1,
+    "exp": "Numerical filing mein har file ka number hota hai, is liye naam se number dhoondne ke liye Alphabetical Index zaroori hota hai."
+  },
+  {
+    "id": 88,
+    "q": "Which filing method groups all documents relating to a particular topic (e.g., 'Admissions', 'Exams') together?",
+    "options": [
+      "Subject-wise filing",
+      "Chronological filing",
+      "Geographical filing",
+      "Box filing"
+    ],
+    "ans": 0,
+    "exp": "Universities aur government offices mein Subject-wise filing sab se zyada mufeed hoti hai."
+  },
+  {
+    "id": 89,
+    "q": "What is 'Centralized Filing'?",
+    "options": [
+      "All files of the organization are kept in one central record room under trained staff",
+      "Every clerk keeps files in their own desk",
+      "Files are only kept on USBs",
+      "Files are stored at home"
+    ],
+    "ans": 0,
+    "exp": "Centralized filing mein poore idare ki files ek hi markazi record room mein rakhi jati hain."
+  },
+  {
+    "id": 90,
+    "q": "What is the main advantage of 'Decentralized (Departmental) Filing'?",
+    "options": [
+      "No risk of loss",
+      "Each department has immediate access to its own confidential and daily-use files",
+      "No need for cabinets",
+      "Zero cost"
+    ],
+    "ans": 1,
+    "exp": "Decentralized filing mein har department apni rozmarrah aur khufiya files apne paas rakhta hai jis se fori rasai milti hai."
+  },
+  {
+    "id": 91,
+    "q": "What is 'Indexing' in office management?",
+    "options": [
+      "Binding a book",
+      "A pointer or guide that shows the exact location of a file or record",
+      "Destroying old files",
+      "Typing a letter"
+    ],
+    "ans": 1,
+    "exp": "Index ek guide ki tarah kaam karta hai jo batata hai ke matlooba file kis cabinet ya shelf mein hai."
+  },
+  {
+    "id": 92,
+    "q": "Which type of index uses individual cards arranged in trays or drawers?",
+    "options": [
+      "Vowel index",
+      "Card index",
+      "Book index",
+      "Bound index"
+    ],
+    "ans": 1,
+    "exp": "Card index mein har record ka alag card hota hai, jis mein naye cards asani se add ya remove kiye ja sakte hain."
+  },
+  {
+    "id": 93,
+    "q": "Which index allows the user to see many titles at a single glance without flipping cards?",
+    "options": [
+      "Closed index",
+      "Bound book index",
+      "Blind index",
+      "Visible index"
+    ],
+    "ans": 3,
+    "exp": "Visible index (strip ya overlapping cards) mein ek hi nazar mein bohot se naam dikh jate hain."
+  },
+  {
+    "id": 94,
+    "q": "In government record classification (Secretariat Instructions), 'Category A' files are kept:",
+    "options": [
+      "For 5 years",
+      "For 1 year only",
+      "For 3 years",
+      "Permanently (never destroyed)"
+    ],
+    "ans": 3,
+    "exp": "Category 'A' files (qanooni, policy aur tareekhi ahmiyat wali) hamesha ke liye mehfooz rakhi jati hain."
+  },
+  {
+    "id": 95,
+    "q": "In record retention, 'Category B' files are generally preserved for:",
+    "options": [
+      "1 month",
+      "10 to 30 years (or permanent without printing)",
+      "2 weeks",
+      "6 months"
+    ],
+    "ans": 1,
+    "exp": "Category 'B' files taweel arse (aksar 10 se 30 saal ya permanent record) ke liye rakhi jati hain."
+  },
+  {
+    "id": 96,
+    "q": "In record classification, 'Category C' files are usually retained for:",
+    "options": [
+      "1 day",
+      "3 to 5 years (or up to 10 years depending on rules)",
+      "Never filed",
+      "100 years"
+    ],
+    "ans": 1,
+    "exp": "Category 'C' files mehdood muddat (aam tor par 3 se 5 saal) ke baad weed out kar di jati hain."
+  },
+  {
+    "id": 97,
+    "q": "Which category of papers ('Category D') is destroyed after 1 year or once action is complete?",
+    "options": [
+      "University statutes",
+      "Ephemeral/routine papers of temporary interest",
+      "Land deeds",
+      "Constitutional amendments"
+    ],
+    "ans": 1,
+    "exp": "Category 'D' mein mamooli aur aarzi papers aate hain jinhein 1 saal baad zaya kar diya jata hai."
+  },
+  {
+    "id": 98,
+    "q": "What is a 'Cross-Reference' in filing?",
+    "options": [
+      "A note placed under one heading pointing to another file where the document is actually stored",
+      "Signing with an X",
+      "Deleting a duplicate file",
+      "Sending a file to two cities"
+    ],
+    "ans": 0,
+    "exp": "Jab ek document do subjects se jura ho to ek file mein asal paper aur doosri mein Cross-Reference sheet lagayi jati hai."
+  },
+  {
+    "id": 99,
+    "q": "What is an 'Out-Guide' or 'Out-Card' placed inside a filing cabinet?",
+    "options": [
+      "A holiday list",
+      "An exit sign",
+      "A marker inserted in place of a borrowed file showing who took it and when",
+      "A visitor pass"
+    ],
+    "ans": 2,
+    "exp": "Jab koi file cabinet se nikali jaye to uski jagah Out-Card rakh diya jata hai taake pata rahe file kis ke paas hai."
+  },
+  {
+    "id": 100,
+    "q": "Which of the following is the biggest disadvantage of a 'Bound Book Index'?",
+    "options": [
+      "It is inflexible — new names cannot be inserted in strict alphabetical order",
+      "It requires electricity",
+      "It is too expensive",
+      "Pages fall out easily"
+    ],
+    "ans": 0,
+    "exp": "Bound book index mein nayi entries ko exact alphabetical order mein beech mein insert nahi kiya ja sakta."
+  },
+  {
+    "id": 101,
+    "q": "What is 'Microfilming' in modern record management?",
+    "options": [
+      "Printing large banners",
+      "Photographing documents in miniature form on film to save storage space",
+      "Shredding documents",
+      "Making YouTube videos"
+    ],
+ 
